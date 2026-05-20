@@ -1,6 +1,24 @@
 # Cordon
 
+<p align="center">
+  <img src="images/logo.png" width="128" height="128" alt="Cordon logo">
+</p>
+
 Cordon is a macOS menu bar app that blocks ads and trackers on your Mac. It runs a local filter on your machine and works across browsers and most apps.
+
+## Screenshots
+
+**Requests** - see blocked ads and trackers in real time
+
+<p align="center">
+  <img src="images/blockers.png" width="720" alt="Cordon Requests view showing blocked network requests">
+</p>
+
+**Filter Lists** - turn filter lists on or off by category
+
+<p align="center">
+  <img src="images/filters.png" width="720" alt="Cordon Filter Lists view">
+</p>
 
 ## Requirements
 
