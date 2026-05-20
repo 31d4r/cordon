@@ -6,6 +6,13 @@
 
 Cordon is a macOS menu bar app that blocks ads and trackers on your Mac. It runs a local filter on your machine and works across browsers and most apps.
 
+## Download
+
+- [Download installer](https://github.com/31d4r/cordon/releases/download/0.0.1/Cordon.dmg) (macOS disk image)
+- [Download ZIP](https://github.com/31d4r/cordon/releases/download/0.0.1/Cordon.zip) (macOS archive)
+
+Open the installer or unzip the archive, then move **Cordon** to your Applications folder. See [How to use](#how-to-use) below for certificate setup and enabling protection.
+
 ## Screenshots
 
 **Requests** - see blocked ads and trackers in real time
@@ -23,9 +30,8 @@ Cordon is a macOS menu bar app that blocks ads and trackers on your Mac. It runs
 ## Requirements
 
 - macOS
-- Xcode (to build the app)
 
-No Go or other tools are needed. The blocking engine is included in the repo.
+To build from source you also need Xcode. No Go or other tools are needed. The blocking engine is included in the repo.
 
 ## Build
 
