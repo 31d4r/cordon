@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+.AppleDouble
+._*
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+Package.resolved
+
+# App packaging
+*.app
+*.dmg
+
+# Secrets and local config
+.env
+*.pem
+*.key
