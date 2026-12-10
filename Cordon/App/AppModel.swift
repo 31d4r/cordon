@@ -167,6 +167,11 @@ final class AppModel {
         blockerStates.values.filter { $0 == .enabled }.count
     }
 
+    /// The pause switch only shows while a blocker is on, or while paused so the user can resume.
+    var showsPauseToggle: Bool {
+        PauseControl.isVisible(enabledBlockerCount: enabledBlockerCount, isPaused: isPaused)
+    }
+
     var hasBlockersNeedingSetup: Bool {
         BlockerBucket.allCases.contains { blockerStates[$0] != .enabled }
     }

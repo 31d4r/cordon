@@ -4,16 +4,22 @@ import SwiftUI
 struct OverviewView: View {
     @Environment(AppModel.self) private var model
     @Environment(\.locale) private var locale
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
         List {
             Section {
                 ProtectionStatusView()
-                Toggle(isOn: pausedBinding) {
-                    Label("Pause Blocking", systemImage: "pause.circle")
+                if model.showsPauseToggle {
+                    Toggle(isOn: pausedBinding) {
+                        Label("Pause Blocking", systemImage: "pause.circle")
+                    }
+                    .transition(.opacity)
                 }
             } footer: {
-                Text("While paused, Safari loads every page without Cordon's rules.")
+                if model.showsPauseToggle {
+                    Text("While paused, Safari loads every page without Cordon's rules.")
+                }
             }
 
             if model.hasBlockersNeedingSetup {
@@ -64,6 +70,7 @@ struct OverviewView: View {
                 }
             }
         }
+        .animation(reduceMotion ? nil : .easeInOut(duration: 0.25), value: model.showsPauseToggle)
         .readableWidth()
         .navigationTitle("Overview")
         .refreshable {
