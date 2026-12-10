@@ -20,7 +20,7 @@ Cordon blocks ads, trackers and malicious sites in Safari on iPhone, iPad and Ma
 
 ## Requirements
 
-- iOS 26 or later, or macOS 26 or later
+- iOS 18 or later, or macOS 15 (Sequoia) or later
 - Safari
 - To build: Xcode 26 or later
 
