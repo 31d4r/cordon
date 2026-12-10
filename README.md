@@ -4,100 +4,61 @@
   <img src="images/logo.png" width="128" height="128" alt="Cordon logo">
 </p>
 
-Cordon is a macOS menu bar app that blocks ads and trackers on your Mac. It runs a local filter on your machine and works across browsers and most apps.
+Cordon blocks ads, trackers and malicious sites in Safari on iPhone, iPad and Mac. It turns well-known public filter lists into Safari content blockers. Safari applies the rules on your device, so Cordon never sees the pages you visit.
 
-## Download
+> Cordon works in Safari and in apps that use Safari's content blockers. It does not filter other browsers or apps, and it doesn't use a VPN, a proxy or a certificate.
 
-- [Download installer](https://github.com/31d4r/cordon/releases/download/0.0.1/Cordon.dmg) (macOS disk image)
-- [Download ZIP](https://github.com/31d4r/cordon/releases/download/0.0.1/Cordon.zip) (macOS archive)
+## Features
 
-Open the installer or unzip the archive, then move **Cordon** to your Applications folder. See [How to use](#how-to-use) below for certificate setup and enabling protection.
-
-## Screenshots
-
-**Requests** - see blocked ads and trackers in real time
-
-<p align="center">
-  <img src="images/blockers.png" width="720" alt="Cordon Requests view showing blocked network requests">
-</p>
-
-**Filter Lists** - turn filter lists on or off by category
-
-<p align="center">
-  <img src="images/filters.png" width="720" alt="Cordon Filter Lists view">
-</p>
+- Five Safari blockers: Ads, Privacy, Annoyances, Security, and Custom (regional lists and your own rules)
+- Turn filter lists on or off by category; regional lists follow your device languages
+- Write your own rules in Adblock Plus syntax
+- Allowlist sites where you don't want blocking
+- Pause all blocking with one switch
+- Lists refresh automatically in the background
+- No account, no analytics, no tracking
 
 ## Requirements
 
-- macOS
+- iOS 26 or later, or macOS 26 or later
+- Safari
+- To build: Xcode 26 or later
 
-To build from source you also need Xcode. No Go or other tools are needed. The blocking engine is included in the repo.
+## Turn on Cordon
+
+**iPhone and iPad:** open the Settings app, tap **Apps**, then **Safari**, then **Extensions**, and turn on every Cordon blocker.
+
+**Mac:** open Safari, choose **Safari > Settings > Extensions**, and turn on every Cordon blocker. The **Open Safari Settings** button in Cordon's Overview takes you there.
+
+Open Cordon once after installing so it can download the filter lists.
 
 ## Build
 
-1. Open `Cordon.xcodeproj` in Xcode
-2. Build and run (Cmd+R)
+1. Open `Cordon.xcodeproj` in Xcode.
+2. Choose the **Cordon** scheme and an iPhone simulator, a device or **My Mac**.
+3. Build and run (Cmd+R).
 
-## How to use
+Running on a device needs a development team with the App Group `group.com.eldartutnjic.Cordon`.
 
-### Step 1: Install the certificate
-
-After you launch Cordon, look for the shield icon in the menu bar (top right of your screen).
-
-1. Click the **Cordon** icon in the menu bar
-2. Click **Install Certificate**
-3. macOS will ask for your password. Enter it when prompted
-4. If macOS asks you to trust the certificate, click **Always Trust**
-
-This certificate lets Cordon filter HTTPS traffic safely on your Mac. You only need to do this once.
-
-To check it worked, open Cordon, go to **Settings**, and click **Verify Certificate Trust**.
-
-### Step 2: Turn on protection
-
-1. Click the **Cordon** icon in the menu bar
-2. Click **Enable Protection**
-
-Wait one to two minutes the first time while filter lists load. When protection is on, the shield icon changes and ads should start getting blocked.
-
-To turn it off, click the icon again and choose **Disable Protection**.
-
-### Step 3: Open Cordon (optional)
-
-Click the menu bar icon and choose **Open Cordon** to see more options:
-
-| Tab | What it does |
-|-----|--------------|
-| **Requests** | See blocked ads and trackers in real time |
-| **Filter Lists** | Turn filter lists on or off (ads, privacy, malware, regional) |
-| **Rules** | Add your own blocking rules, one per line |
-| **Settings** | Certificate, ignored hosts, launch at login |
-
-You do not need to open the main window for basic use. Install the certificate, enable protection, and you are done.
-
-## Browser tips
-
-If Brave or Chrome show a certificate warning:
-
-- Reinstall the certificate from **Settings**
-- Turn off Secure DNS in the browser privacy settings
-- Turn off QUIC in `brave://flags` or `chrome://flags`
-- Quit and reopen the browser
-
-## Limitations
-
-Some apps ignore the system proxy or use their own security. Banking apps may not work with protection on. You can add domains to **Ignored Hosts** in Settings to skip filtering for specific sites.
-
-Cordon only protects the Mac it runs on. It does not block ads on other devices on your network (phones, TVs, etc.).
-
-## Uninstall
-
-1. Disable protection from the menu bar
-2. In **Settings**, click **Uninstall Certificate**
-3. Delete the app
-
-To remove leftover files:
+Run the tests:
 
 ```bash
-rm -rf ~/Library/Application\ Support/Cordon/
+xcodebuild -project Cordon.xcodeproj -scheme Cordon \
+  -destination 'platform=iOS Simulator,name=iPhone 17' \
+  -quiet test CODE_SIGNING_ALLOWED=NO
 ```
+
+## Documentation
+
+- [AGENTS.md](AGENTS.md) – rules for contributors and coding agents
+- [docs/architecture.md](docs/architecture.md) – how it works
+- [docs/filter-lists.md](docs/filter-lists.md) – lists, supported syntax, limits
+- [docs/testing.md](docs/testing.md) – tests and manual checks
+
+## Limits
+
+Safari allows 150,000 rules per blocker. When the lists you choose are bigger, Cordon keeps the highest-priority rules and shows how many were left out. Some advanced filter rules (scriptlets, extended CSS, redirects) can't run in a content blocker; a Safari Web Extension for those is planned.
+
+## Upgrading from the old Mac app
+
+Cordon 0.0.x was a menu bar app with a local proxy and a root certificate. This version replaces it. If you used the old app, remove its certificate in Keychain Access (search for "Cordon Personal CA"), turn off any proxy it set in System Settings > Network, and delete `~/Library/Application Support/Cordon/`.
