@@ -50,10 +50,10 @@ xcodebuild -project Cordon.xcodeproj -scheme Cordon \
 
 ## Documentation
 
-- [AGENTS.md](AGENTS.md) – rules for contributors and coding agents
-- [docs/architecture.md](docs/architecture.md) – how it works
-- [docs/filter-lists.md](docs/filter-lists.md) – lists, supported syntax, limits
-- [docs/testing.md](docs/testing.md) – tests and manual checks
+- [AGENTS.md](AGENTS.md): rules for contributors and coding agents
+- [docs/architecture.md](docs/architecture.md): how it works
+- [docs/filter-lists.md](docs/filter-lists.md): lists, supported syntax, limits
+- [docs/testing.md](docs/testing.md): tests and manual checks
 
 ## Limits
 

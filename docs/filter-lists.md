@@ -35,7 +35,7 @@ Smoke test on 2026-12-10 with the defaults for German and Serbian plus all annoy
 | Security | 149,000 | 70,625 |
 | Custom | 4,078 | 0 |
 
-URLhaus alone is larger than one blocker, so the phishing list is now ordered first. Splitting big lists across extra buckets is a next-milestone item. WebKit took about 3–6 s per bucket; the largest JSON was about 30 MB.
+URLhaus alone is larger than one blocker, so the phishing list is now ordered first. Splitting big lists across extra buckets is a next-milestone item. WebKit took about 3 to 6 s per bucket; the largest JSON was about 30 MB.
 
 ## Supported syntax
 
