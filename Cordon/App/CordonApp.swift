@@ -11,6 +11,9 @@ struct CordonApp: App {
                 .environment(model)
                 .environment(\.locale, AppLocale.current)
                 .task { await model.start() }
+                #if os(macOS)
+                .task { await refreshBlockerStatesOnActivation() }
+                #endif
         }
         #if os(macOS)
         .defaultSize(width: 920, height: 640)
@@ -35,4 +38,14 @@ struct CordonApp: App {
             }
         }
     }
+
+    #if os(macOS)
+    /// scenePhase doesn't reliably follow app activation on macOS, so also listen for it.
+    /// Coming back from Safari's settings then shows the new blocker state right away.
+    private func refreshBlockerStatesOnActivation() async {
+        for await _ in NotificationCenter.default.notifications(named: NSApplication.didBecomeActiveNotification) {
+            await model.refreshBlockerStates()
+        }
+    }
+    #endif
 }
