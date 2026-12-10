@@ -7,75 +7,17 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		02550472E74D586F1C8AF7AD /* CordonCore in Frameworks */ = {
-			isa = PBXBuildFile;
-			productRef = 2938CAC8AEBD58E2B7006B37 /* CordonCore */;
-		};
-		083ABC62BF517E1D3B03D966 /* CordonBlockerCustom.appex in Embed Foundation Extensions */ = {
-			isa = PBXBuildFile;
-			fileRef = 7A6F03936F16EE981DB7D697 /* CordonBlockerCustom.appex */;
-			settings = {
-				ATTRIBUTES = (
-					RemoveHeadersOnCopy,
-				);
-			};
-		};
-		0AE9568B867E3E6DF0A81585 /* CordonCore in Frameworks */ = {
-			isa = PBXBuildFile;
-			productRef = 29F34AC1EA07FDDB4ABEC76B /* CordonCore */;
-		};
-		1D06FDE06742A756D1FBC55C /* CordonCore in Frameworks */ = {
-			isa = PBXBuildFile;
-			productRef = BD10713ECD3B88ECFA96B08D /* CordonCore */;
-		};
-		53B4F3B534D3ED775F25EA7C /* CordonBlockerSecurity.appex in Embed Foundation Extensions */ = {
-			isa = PBXBuildFile;
-			fileRef = 86CD94EB7C870D0832FDA7EE /* CordonBlockerSecurity.appex */;
-			settings = {
-				ATTRIBUTES = (
-					RemoveHeadersOnCopy,
-				);
-			};
-		};
-		72FAAED3E0D01A63183ECB20 /* CordonCore in Frameworks */ = {
-			isa = PBXBuildFile;
-			productRef = 7B32CDBAE024CBDB90D18A09 /* CordonCore */;
-		};
-		862AD085F2738CE246669C49 /* CordonBlockerPrivacy.appex in Embed Foundation Extensions */ = {
-			isa = PBXBuildFile;
-			fileRef = D3F83E9C0F3FF1DC9400C8EA /* CordonBlockerPrivacy.appex */;
-			settings = {
-				ATTRIBUTES = (
-					RemoveHeadersOnCopy,
-				);
-			};
-		};
-		88E93F1A73F9BAB0D5D8AE2E /* CordonCore in Frameworks */ = {
-			isa = PBXBuildFile;
-			productRef = 8C87F5DB7AB0897E38D0A786 /* CordonCore */;
-		};
-		A8AA4077B1FA4C41DC3F8DCD /* CordonBlockerAnnoyances.appex in Embed Foundation Extensions */ = {
-			isa = PBXBuildFile;
-			fileRef = 9D322CCE161BD945C4ABE2EC /* CordonBlockerAnnoyances.appex */;
-			settings = {
-				ATTRIBUTES = (
-					RemoveHeadersOnCopy,
-				);
-			};
-		};
-		E2CF8712F33BC03A58991738 /* CordonCore in Frameworks */ = {
-			isa = PBXBuildFile;
-			productRef = 7DB9F07C59667C016BE74EC8 /* CordonCore */;
-		};
-		F39BBCBF280F67527DD663C0 /* CordonBlockerAds.appex in Embed Foundation Extensions */ = {
-			isa = PBXBuildFile;
-			fileRef = F8847C80548B0976B3799617 /* CordonBlockerAds.appex */;
-			settings = {
-				ATTRIBUTES = (
-					RemoveHeadersOnCopy,
-				);
-			};
-		};
+		02550472E74D586F1C8AF7AD /* CordonCore in Frameworks */ = {isa = PBXBuildFile; productRef = 2938CAC8AEBD58E2B7006B37 /* CordonCore */; };
+		083ABC62BF517E1D3B03D966 /* CordonBlockerCustom.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 7A6F03936F16EE981DB7D697 /* CordonBlockerCustom.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		0AE9568B867E3E6DF0A81585 /* CordonCore in Frameworks */ = {isa = PBXBuildFile; productRef = 29F34AC1EA07FDDB4ABEC76B /* CordonCore */; };
+		1D06FDE06742A756D1FBC55C /* CordonCore in Frameworks */ = {isa = PBXBuildFile; productRef = BD10713ECD3B88ECFA96B08D /* CordonCore */; };
+		53B4F3B534D3ED775F25EA7C /* CordonBlockerSecurity.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 86CD94EB7C870D0832FDA7EE /* CordonBlockerSecurity.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		72FAAED3E0D01A63183ECB20 /* CordonCore in Frameworks */ = {isa = PBXBuildFile; productRef = 7B32CDBAE024CBDB90D18A09 /* CordonCore */; };
+		862AD085F2738CE246669C49 /* CordonBlockerPrivacy.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D3F83E9C0F3FF1DC9400C8EA /* CordonBlockerPrivacy.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		88E93F1A73F9BAB0D5D8AE2E /* CordonCore in Frameworks */ = {isa = PBXBuildFile; productRef = 8C87F5DB7AB0897E38D0A786 /* CordonCore */; };
+		A8AA4077B1FA4C41DC3F8DCD /* CordonBlockerAnnoyances.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 9D322CCE161BD945C4ABE2EC /* CordonBlockerAnnoyances.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E2CF8712F33BC03A58991738 /* CordonCore in Frameworks */ = {isa = PBXBuildFile; productRef = 7DB9F07C59667C016BE74EC8 /* CordonCore */; };
+		F39BBCBF280F67527DD663C0 /* CordonBlockerAds.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = F8847C80548B0976B3799617 /* CordonBlockerAds.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -83,35 +25,35 @@
 			isa = PBXContainerItemProxy;
 			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 22DE0DEC1116FE1F9ACFE239 /* CordonBlockerAds */;
+			remoteGlobalIDString = 22DE0DEC1116FE1F9ACFE239;
 			remoteInfo = CordonBlockerAds;
 		};
 		33C5C58780B5C94DD9A862F6 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = B6F1DABACB6C217FF50E1A63 /* CordonBlockerPrivacy */;
+			remoteGlobalIDString = B6F1DABACB6C217FF50E1A63;
 			remoteInfo = CordonBlockerPrivacy;
 		};
 		44242D1F8F3DAB5E5D1ECA2E /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 82392F7F70008A7ED1C7083D /* CordonBlockerAnnoyances */;
+			remoteGlobalIDString = 82392F7F70008A7ED1C7083D;
 			remoteInfo = CordonBlockerAnnoyances;
 		};
 		5220132B0EF86132D35C18AE /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 9E484F47E570B6E9B83955C8 /* CordonBlockerSecurity */;
+			remoteGlobalIDString = 9E484F47E570B6E9B83955C8;
 			remoteInfo = CordonBlockerSecurity;
 		};
 		F9047F8F040FD8AA43B3EECA /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 1BF50A5C6998179F555E957F /* CordonBlockerCustom */;
+			remoteGlobalIDString = 1BF50A5C6998179F555E957F;
 			remoteInfo = CordonBlockerCustom;
 		};
 /* End PBXContainerItemProxy section */
@@ -135,55 +77,13 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		49250341B6F9D3BD03DCCEA9 /* Cordon.app */ = {
-			isa = PBXFileReference;
-			explicitFileType = wrapper.application;
-			includeInIndex = 0;
-			path = Cordon.app;
-			sourceTree = BUILT_PRODUCTS_DIR;
-		};
-		7A6F03936F16EE981DB7D697 /* CordonBlockerCustom.appex */ = {
-			isa = PBXFileReference;
-			explicitFileType = "wrapper.app-extension";
-			includeInIndex = 0;
-			path = CordonBlockerCustom.appex;
-			sourceTree = BUILT_PRODUCTS_DIR;
-		};
-		86CD94EB7C870D0832FDA7EE /* CordonBlockerSecurity.appex */ = {
-			isa = PBXFileReference;
-			explicitFileType = "wrapper.app-extension";
-			includeInIndex = 0;
-			path = CordonBlockerSecurity.appex;
-			sourceTree = BUILT_PRODUCTS_DIR;
-		};
-		9D322CCE161BD945C4ABE2EC /* CordonBlockerAnnoyances.appex */ = {
-			isa = PBXFileReference;
-			explicitFileType = "wrapper.app-extension";
-			includeInIndex = 0;
-			path = CordonBlockerAnnoyances.appex;
-			sourceTree = BUILT_PRODUCTS_DIR;
-		};
-		9FCEB557F2006889B890B314 /* CordonCore */ = {
-			isa = PBXFileReference;
-			lastKnownFileType = wrapper;
-			name = CordonCore;
-			path = Packages/CordonCore;
-			sourceTree = "<group>";
-		};
-		D3F83E9C0F3FF1DC9400C8EA /* CordonBlockerPrivacy.appex */ = {
-			isa = PBXFileReference;
-			explicitFileType = "wrapper.app-extension";
-			includeInIndex = 0;
-			path = CordonBlockerPrivacy.appex;
-			sourceTree = BUILT_PRODUCTS_DIR;
-		};
-		F8847C80548B0976B3799617 /* CordonBlockerAds.appex */ = {
-			isa = PBXFileReference;
-			explicitFileType = "wrapper.app-extension";
-			includeInIndex = 0;
-			path = CordonBlockerAds.appex;
-			sourceTree = BUILT_PRODUCTS_DIR;
-		};
+		49250341B6F9D3BD03DCCEA9 /* Cordon.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Cordon.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7A6F03936F16EE981DB7D697 /* CordonBlockerCustom.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CordonBlockerCustom.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		86CD94EB7C870D0832FDA7EE /* CordonBlockerSecurity.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CordonBlockerSecurity.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		9D322CCE161BD945C4ABE2EC /* CordonBlockerAnnoyances.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CordonBlockerAnnoyances.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		9FCEB557F2006889B890B314 /* CordonCore */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = CordonCore; path = Packages/CordonCore; sourceTree = "<group>"; };
+		D3F83E9C0F3FF1DC9400C8EA /* CordonBlockerPrivacy.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CordonBlockerPrivacy.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F8847C80548B0976B3799617 /* CordonBlockerAds.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CordonBlockerAds.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -486,13 +386,10 @@
 				LastSwiftUpdateCheck = 2650;
 				LastUpgradeCheck = 2650;
 				TargetAttributes = {
-					F01C2E624E08A72BC055B46F = {
+					1BF50A5C6998179F555E957F = {
 						CreatedOnToolsVersion = 26.5;
 					};
 					22DE0DEC1116FE1F9ACFE239 = {
-						CreatedOnToolsVersion = 26.5;
-					};
-					B6F1DABACB6C217FF50E1A63 = {
 						CreatedOnToolsVersion = 26.5;
 					};
 					82392F7F70008A7ED1C7083D = {
@@ -501,7 +398,10 @@
 					9E484F47E570B6E9B83955C8 = {
 						CreatedOnToolsVersion = 26.5;
 					};
-					1BF50A5C6998179F555E957F = {
+					B6F1DABACB6C217FF50E1A63 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					F01C2E624E08A72BC055B46F = {
 						CreatedOnToolsVersion = 26.5;
 					};
 				};
@@ -679,13 +579,13 @@
 				MARKETING_VERSION = 0.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.eldartutnjic.Cordon.ContentBlocker.Custom;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
 				SKIP_INSTALL = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				SDKROOT = auto;
 			};
 			name = Release;
 		};
@@ -716,13 +616,13 @@
 				MARKETING_VERSION = 0.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.eldartutnjic.Cordon.ContentBlocker.Security;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
 				SKIP_INSTALL = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				SDKROOT = auto;
 			};
 			name = Debug;
 		};
@@ -748,6 +648,7 @@
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphone*]" = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -759,12 +660,12 @@
 				MARKETING_VERSION = 0.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.eldartutnjic.Cordon;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				SDKROOT = auto;
 			};
 			name = Release;
 		};
@@ -795,13 +696,13 @@
 				MARKETING_VERSION = 0.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.eldartutnjic.Cordon.ContentBlocker.Ads;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
 				SKIP_INSTALL = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				SDKROOT = auto;
 			};
 			name = Release;
 		};
@@ -832,13 +733,13 @@
 				MARKETING_VERSION = 0.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.eldartutnjic.Cordon.ContentBlocker.Ads;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
 				SKIP_INSTALL = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				SDKROOT = auto;
 			};
 			name = Debug;
 		};
@@ -869,13 +770,13 @@
 				MARKETING_VERSION = 0.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.eldartutnjic.Cordon.ContentBlocker.Privacy;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
 				SKIP_INSTALL = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				SDKROOT = auto;
 			};
 			name = Release;
 		};
@@ -886,22 +787,22 @@
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = 89ZNTTCP5L;
+				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_NO_COMMON_BLOCKS = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
-				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				SWIFT_VERSION = 6.0;
-				SWIFT_STRICT_CONCURRENCY = complete;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_TREAT_WARNINGS_AS_ERRORS = NO;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
 				SDKROOT = auto;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				ENABLE_NS_ASSERTIONS = NO;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = NO;
+				SWIFT_VERSION = 6.0;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -933,13 +834,13 @@
 				MARKETING_VERSION = 0.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.eldartutnjic.Cordon.ContentBlocker.Annoyances;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
 				SKIP_INSTALL = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				SDKROOT = auto;
 			};
 			name = Release;
 		};
@@ -970,13 +871,13 @@
 				MARKETING_VERSION = 0.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.eldartutnjic.Cordon.ContentBlocker.Privacy;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
 				SKIP_INSTALL = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				SDKROOT = auto;
 			};
 			name = Debug;
 		};
@@ -1007,13 +908,13 @@
 				MARKETING_VERSION = 0.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.eldartutnjic.Cordon.ContentBlocker.Annoyances;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
 				SKIP_INSTALL = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				SDKROOT = auto;
 			};
 			name = Debug;
 		};
@@ -1039,6 +940,7 @@
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphone*]" = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -1050,12 +952,12 @@
 				MARKETING_VERSION = 0.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.eldartutnjic.Cordon;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				SDKROOT = auto;
 			};
 			name = Debug;
 		};
@@ -1086,13 +988,13 @@
 				MARKETING_VERSION = 0.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.eldartutnjic.Cordon.ContentBlocker.Security;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
 				SKIP_INSTALL = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				SDKROOT = auto;
 			};
 			name = Release;
 		};
@@ -1103,29 +1005,29 @@
 				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
-				DEVELOPMENT_TEAM = 89ZNTTCP5L;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GCC_NO_COMMON_BLOCKS = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
-				MACOSX_DEPLOYMENT_TARGET = 26.0;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				SWIFT_VERSION = 6.0;
-				SWIFT_STRICT_CONCURRENCY = complete;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_TREAT_WARNINGS_AS_ERRORS = NO;
-				SDKROOT = auto;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 89ZNTTCP5L;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_OPTIMIZATION_LEVEL = 0;
 				GCC_PREPROCESSOR_DEFINITIONS = (
 					"DEBUG=1",
 					"$(inherited)",
 				);
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
 				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = auto;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = NO;
+				SWIFT_VERSION = 6.0;
 			};
 			name = Debug;
 		};
@@ -1156,13 +1058,13 @@
 				MARKETING_VERSION = 0.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.eldartutnjic.Cordon.ContentBlocker.Custom;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
 				SKIP_INSTALL = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				SDKROOT = auto;
 			};
 			name = Debug;
 		};
