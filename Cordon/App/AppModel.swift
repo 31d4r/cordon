@@ -171,6 +171,30 @@ final class AppModel {
         BlockerBucket.allCases.contains { blockerStates[$0] != .enabled }
     }
 
+    /// True where a public API can open Safari's extension settings: macOS, and iOS 26.2 or later.
+    var canOpenSafariExtensionSettings: Bool {
+        #if os(macOS)
+        true
+        #else
+        if #available(iOS 26.2, *) { true } else { false }
+        #endif
+    }
+
+    /// Opens Safari's extension settings at the blockers that are still off.
+    /// Returns false if the system couldn't open them; the written steps remain the fallback.
+    func openSafariExtensionSettings() async -> Bool {
+        let pending = BlockerBucket.allCases.filter { blockerStates[$0] != .enabled }
+        let buckets = pending.isEmpty ? BlockerBucket.allCases : pending
+        #if os(macOS)
+        return await blockers.openSafariExtensionSettings(for: buckets)
+        #else
+        if #available(iOS 26.2, *) {
+            return await blockers.openSafariExtensionSettings(for: buckets)
+        }
+        return false
+        #endif
+    }
+
     private func reloadAllBlockers() async {
         var failedCount = 0
         for bucket in BlockerBucket.allCases {
@@ -183,13 +207,6 @@ final class AppModel {
         }
         await refreshBlockerStates()
     }
-
-    #if os(macOS)
-    func openSafariExtensionSettings() async {
-        let bucket = BlockerBucket.allCases.first { blockerStates[$0] != .enabled } ?? .ads
-        await blockers.showSafariSettings(for: bucket)
-    }
-    #endif
 
     // MARK: - Settings
 

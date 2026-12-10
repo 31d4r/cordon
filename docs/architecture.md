@@ -63,7 +63,7 @@ Pause writes the placeholder rule to every bucket and reloads; resume rebuilds f
 - `AppModel.start()` loads settings, rebuilds missing blockers (`onlyMissing`), reads blocker state with `getStateOfContentBlocker`, and starts automatic refresh.
 - Settings changes are debounced (800 ms) and chained so only one rebuild runs at a time.
 - Refresh: iOS uses `BGAppRefreshTask` (`com.eldartutnjic.Cordon.refresh`, earliest 12 h); macOS checks hourly while the app runs and updates lists older than 24 h.
-- On macOS, Overview offers a button that opens Safari's extension settings.
+- Overview shows an "Open Safari Extensions Settings" button and written, numbered steps until every blocker is on. The button uses `SFSafariApplication.showPreferencesForExtension` on macOS and `SFSafariSettings.openExtensionsSettings(forIdentifiers:)` on iOS 26.2 and later; on iOS 18 to 26.1 there is no public API, so only the steps show. Never use private `prefs:` / `App-prefs:` URLs (App Store guideline 2.5.1).
 
 ## Xcode project
 
