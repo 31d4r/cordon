@@ -1,4 +1,4 @@
-# Cordon – agent guide
+# Cordon agent guide
 
 Cordon is a Safari content blocker for iOS 18+ and macOS 15+ (newer looks are gated with `#available`). Stack: one multiplatform SwiftUI app target, Swift 6 with complete strict concurrency, `@Observable`, async/await, and a local Swift package `Packages/CordonCore`. No third-party dependencies, no analytics.
 
