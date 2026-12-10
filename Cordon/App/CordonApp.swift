@@ -1,0 +1,38 @@
+import SwiftUI
+
+@main
+struct CordonApp: App {
+    @State private var model = AppModel.live()
+    @Environment(\.scenePhase) private var scenePhase
+
+    var body: some Scene {
+        WindowGroup {
+            RootView()
+                .environment(model)
+                .environment(\.locale, AppLocale.current)
+                .task { await model.start() }
+        }
+        #if os(macOS)
+        .defaultSize(width: 920, height: 640)
+        #endif
+        #if os(iOS)
+        .backgroundTask(.appRefresh(BackgroundRefresh.taskIdentifier)) { [model] in
+            await model.performBackgroundRefresh()
+        }
+        #endif
+        .onChange(of: scenePhase) { _, phase in
+            switch phase {
+            case .active:
+                Task { await model.refreshBlockerStates() }
+            case .background:
+                #if os(iOS)
+                BackgroundRefresh.schedule()
+                #endif
+            case .inactive:
+                break
+            @unknown default:
+                break
+            }
+        }
+    }
+}
