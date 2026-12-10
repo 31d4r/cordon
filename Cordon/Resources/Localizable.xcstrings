@@ -33,6 +33,9 @@
         }
       }
     },
+    "%lld." : {
+
+    },
     "About Cordon" : {
 
     },
@@ -79,7 +82,7 @@
     "Blocks trackers and analytics that follow you across websites." : {
 
     },
-    "Choose Safari > Settings, then click Extensions." : {
+    "Click Extensions." : {
 
     },
     "Cordon Ads" : {
@@ -100,6 +103,9 @@
     "Cordon couldn't change the pause setting. Try again." : {
 
     },
+    "Cordon couldn't open Safari's settings. Follow the steps below instead." : {
+
+    },
     "Cordon couldn't save the updated filters. Try again." : {
 
     },
@@ -110,6 +116,9 @@
 
     },
     "Cordon downloads filter list updates about once a day." : {
+
+    },
+    "Cordon has five blockers: %@. If you use Safari profiles, turn them on for each profile." : {
 
     },
     "Cordon has no account, no analytics and no tracking." : {
@@ -145,10 +154,16 @@
     "Filter lists haven't been downloaded yet." : {
 
     },
+    "Go back and repeat step 4 for each Cordon blocker." : {
+
+    },
     "Hides cookie banners, social widgets and pop-ups. Can break some websites." : {
 
     },
     "Hides elements matching a CSS selector on one site." : {
+
+    },
+    "In the menu bar, choose Safari > Settings." : {
 
     },
     "Last Updated" : {
@@ -179,6 +194,9 @@
 
     },
     "Open the Settings app." : {
+
+    },
+    "Opens Safari's settings, where you turn on the Cordon blockers." : {
 
     },
     "Overview" : {
@@ -235,7 +253,7 @@
     "Security" : {
 
     },
-    "Select the checkbox next to every Cordon blocker." : {
+    "Select the checkbox next to each Cordon blocker." : {
 
     },
     "Settings" : {
@@ -244,10 +262,13 @@
     "Some filter lists couldn't be downloaded. Cordon is using the last copy it saved." : {
 
     },
-    "Tap Apps, then Safari." : {
+    "Tap Apps, then tap Safari." : {
 
     },
     "Tap Extensions." : {
+
+    },
+    "Tap a Cordon blocker, then turn on Allow Extension." : {
 
     },
     "That isn't a website address" : {
@@ -260,9 +281,6 @@
 
     },
     "Turn On Cordon in Safari" : {
-
-    },
-    "Turn on every Cordon blocker." : {
 
     },
     "Turns off all blocking on a site." : {

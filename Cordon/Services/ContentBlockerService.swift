@@ -30,9 +30,31 @@ struct ContentBlockerService: Sendable {
     }
 
     #if os(macOS)
-    /// Opens Safari's Extensions settings with the blocker selected.
-    func showSafariSettings(for bucket: BlockerBucket) async {
-        try? await SFSafariApplication.showPreferencesForExtension(withIdentifier: identifier(for: bucket))
+    /// Opens Safari's Extensions settings with the blocker selected. Returns false if Safari
+    /// couldn't do it, for example when the extension isn't installed or Safari is missing.
+    @MainActor
+    func openSafariExtensionSettings(for buckets: [BlockerBucket]) async -> Bool {
+        guard let bucket = buckets.first else { return false }
+        do {
+            try await SFSafariApplication.showPreferencesForExtension(withIdentifier: identifier(for: bucket))
+            return true
+        } catch {
+            return false
+        }
+    }
+    #else
+    /// Opens Settings at Safari's Extensions. With one blocker it opens that blocker's page;
+    /// with several it opens the list and highlights them. Public API since iOS 26.2.
+    @available(iOS 26.2, *)
+    @MainActor
+    func openSafariExtensionSettings(for buckets: [BlockerBucket]) async -> Bool {
+        guard !buckets.isEmpty else { return false }
+        do {
+            try await SFSafariSettings.openExtensionsSettings(forIdentifiers: buckets.map(identifier(for:)))
+            return true
+        } catch {
+            return false
+        }
     }
     #endif
 }

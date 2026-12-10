@@ -26,9 +26,9 @@ Cordon blocks ads, trackers and malicious sites in Safari on iPhone, iPad and Ma
 
 ## Turn on Cordon
 
-**iPhone and iPad:** open the Settings app, tap **Apps**, then **Safari**, then **Extensions**, and turn on every Cordon blocker.
+**iPhone and iPad:** open the Settings app, tap **Apps**, then **Safari**, then **Extensions**. Tap each Cordon blocker and turn on **Allow Extension**.
 
-**Mac:** open Safari, choose **Safari > Settings > Extensions**, and turn on every Cordon blocker. The **Open Safari Settings** button in Cordon's Overview takes you there.
+**Mac:** open Safari, choose **Safari > Settings > Extensions**, and turn on every Cordon blocker. Cordon's Overview has an **Open Safari Extensions Settings** button (on iOS 26.2 and later, and on Mac) and shows these steps until every blocker is on.
 
 Open Cordon once after installing so it can download the filter lists.
 

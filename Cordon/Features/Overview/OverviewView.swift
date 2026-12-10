@@ -17,8 +17,12 @@ struct OverviewView: View {
             }
 
             if model.hasBlockersNeedingSetup {
-                Section("Turn On Cordon in Safari") {
+                Section {
                     SetupStepsView()
+                } header: {
+                    Text("Turn On Cordon in Safari")
+                } footer: {
+                    SetupStepsFooter()
                 }
             }
 
