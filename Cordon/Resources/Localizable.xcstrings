@@ -1,0 +1,303 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%lld of %lld blockers are on in Safari" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld blockers are on in Safari"
+          }
+        }
+      }
+    },
+    "%lld rules" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld rule"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld rules"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "About Cordon" : {
+
+    },
+    "Active: %lld. Not supported in Safari: %lld." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Active: %1$lld. Not supported in Safari: %2$lld."
+          }
+        }
+      }
+    },
+    "Add" : {
+
+    },
+    "Add a website above if Cordon breaks it." : {
+
+    },
+    "Ads" : {
+
+    },
+    "Allowed Websites" : {
+
+    },
+    "Allowlist" : {
+
+    },
+    "Annoyances" : {
+
+    },
+    "Blocking is paused" : {
+
+    },
+    "Blocks a domain and its subdomains." : {
+
+    },
+    "Blocks ads and ad servers." : {
+
+    },
+    "Blocks known malware and phishing websites." : {
+
+    },
+    "Blocks trackers and analytics that follow you across websites." : {
+
+    },
+    "Choose Safari > Settings, then click Extensions." : {
+
+    },
+    "Cordon Ads" : {
+
+    },
+    "Cordon Annoyances" : {
+
+    },
+    "Cordon Custom" : {
+
+    },
+    "Cordon Privacy" : {
+
+    },
+    "Cordon Security" : {
+
+    },
+    "Cordon couldn't change the pause setting. Try again." : {
+
+    },
+    "Cordon couldn't save the updated filters. Try again." : {
+
+    },
+    "Cordon couldn't save your settings. Try again." : {
+
+    },
+    "Cordon doesn't block anything on these websites or their subdomains." : {
+
+    },
+    "Cordon downloads filter list updates about once a day." : {
+
+    },
+    "Cordon has no account, no analytics and no tracking." : {
+
+    },
+    "Custom rules" : {
+
+    },
+    "Each blocker holds up to 150,000 rules, so Cordon spreads its rules across five." : {
+
+    },
+    "Enter a domain such as example.com." : {
+
+    },
+    "Examples" : {
+
+    },
+    "Extra ad blocking for websites in a specific language. Turn on the ones you read." : {
+
+    },
+    "Filter List Credits" : {
+
+    },
+    "Filter Lists" : {
+
+    },
+    "Filter Updates" : {
+
+    },
+    "Filter lists are maintained by their authors and used under their own licenses." : {
+
+    },
+    "Filter lists haven't been downloaded yet." : {
+
+    },
+    "Hides cookie banners, social widgets and pop-ups. Can break some websites." : {
+
+    },
+    "Hides elements matching a CSS selector on one site." : {
+
+    },
+    "Last Updated" : {
+
+    },
+    "Last download failed" : {
+
+    },
+    "No Allowed Websites" : {
+
+    },
+    "OK" : {
+
+    },
+    "Off" : {
+
+    },
+    "On" : {
+
+    },
+    "One Rule per Line" : {
+
+    },
+    "Open Safari Extensions Settings" : {
+
+    },
+    "Open Safari." : {
+
+    },
+    "Open the Settings app." : {
+
+    },
+    "Overview" : {
+
+    },
+    "Pause Blocking" : {
+
+    },
+    "Privacy" : {
+
+    },
+    "Protection is off" : {
+
+    },
+    "Protection is on" : {
+
+    },
+    "Protection is partly on" : {
+
+    },
+    "Regional" : {
+
+    },
+    "Remove" : {
+
+    },
+    "Reset" : {
+
+    },
+    "Reset Cordon to its defaults?" : {
+
+    },
+    "Reset to Defaults" : {
+
+    },
+    "Rules" : {
+
+    },
+    "Rules in Safari" : {
+
+    },
+    "Safari Blockers" : {
+
+    },
+    "Safari applies Cordon's rules on your device. Cordon never sees the websites you visit." : {
+
+    },
+    "Safari didn't accept the new rules. Make sure the Cordon blockers are turned on in Safari." : {
+
+    },
+    "Save" : {
+
+    },
+    "Security" : {
+
+    },
+    "Select the checkbox next to every Cordon blocker." : {
+
+    },
+    "Settings" : {
+
+    },
+    "Some filter lists couldn't be downloaded. Cordon is using the last copy it saved." : {
+
+    },
+    "Tap Apps, then Safari." : {
+
+    },
+    "Tap Extensions." : {
+
+    },
+    "That isn't a website address" : {
+
+    },
+    "The only network requests Cordon makes are downloads of the filter lists you turn on, straight from their publishers." : {
+
+    },
+    "This build has no App Group, so Safari can't read Cordon's rules." : {
+
+    },
+    "Turn On Cordon in Safari" : {
+
+    },
+    "Turn on every Cordon blocker." : {
+
+    },
+    "Turns off all blocking on a site." : {
+
+    },
+    "Turns the default filter lists back on and removes your custom rules and allowed websites." : {
+
+    },
+    "Unknown" : {
+
+    },
+    "Update Filters Automatically" : {
+
+    },
+    "Update Filters Now" : {
+
+    },
+    "Updating filter lists…" : {
+
+    },
+    "Version" : {
+
+    },
+    "Website to allow" : {
+
+    },
+    "While paused, Safari loads every page without Cordon's rules." : {
+
+    },
+    "Your custom rules and allowed websites will be deleted." : {
+
+    },
+    "example.com" : {
+
+    }
+  },
+  "version" : "1.0"
+}
