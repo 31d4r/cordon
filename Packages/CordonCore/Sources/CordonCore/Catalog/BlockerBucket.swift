@@ -16,11 +16,11 @@ public enum BlockerBucket: String, Codable, CaseIterable, Sendable, Identifiable
     /// Must match `PRODUCT_BUNDLE_IDENTIFIER` of the matching extension target.
     public var extensionSuffix: String {
         switch self {
-        case .ads: "ContentBlocker.Ads"
-        case .privacy: "ContentBlocker.Privacy"
-        case .annoyances: "ContentBlocker.Annoyances"
-        case .security: "ContentBlocker.Security"
-        case .custom: "ContentBlocker.Custom"
+        case .ads: "ContentBlockerAds"
+        case .privacy: "ContentBlockerPrivacy"
+        case .annoyances: "ContentBlockerAnnoyances"
+        case .security: "ContentBlockerSecurity"
+        case .custom: "ContentBlockerCustom"
         }
     }
 

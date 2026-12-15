@@ -46,11 +46,11 @@ filter list URLs ──URLSession──▶ FilterListCache (App Group/Lists)
 
 | Bucket | Extension bundle ID | Contents |
 |--------|--------------------|----------|
-| Ads | `com.eldartutnjic.Cordon.ContentBlocker.Ads` | Ads lists |
-| Privacy | `…ContentBlocker.Privacy` | Tracking lists |
-| Annoyances | `…ContentBlocker.Annoyances` | Cookie, social, annoyance lists |
-| Security | `…ContentBlocker.Security` | Phishing and malware lists |
-| Custom | `…ContentBlocker.Custom` | Regional lists and the user's own block rules |
+| Ads | `com.eldartutnjic.Cordon.ContentBlockerAds` | Ads lists |
+| Privacy | `…ContentBlockerPrivacy` | Tracking lists |
+| Annoyances | `…ContentBlockerAnnoyances` | Cookie, social, annoyance lists |
+| Security | `…ContentBlockerSecurity` | Phishing and malware lists |
+| Custom | `…ContentBlockerCustom` | Regional lists and the user's own block rules |
 
 All five targets compile `ContentBlocker/ContentBlockerRequestHandler.swift`. Each target sets `CORDON_BUCKET`, which `Info.plist` exposes as `CordonBucket`; the handler serves that bucket's file from the App Group, or an inline placeholder if the file is missing.
 
