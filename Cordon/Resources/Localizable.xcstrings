@@ -80,6 +80,9 @@
     "About Cordon" : {
 
     },
+    "Acknowledgements" : {
+
+    },
     "Add" : {
 
     },
@@ -119,6 +122,9 @@
     "Annoyances" : {
 
     },
+    "Automatic Updates" : {
+
+    },
     "Blocks %@" : {
 
     },
@@ -135,6 +141,9 @@
 
     },
     "Checking" : {
+
+    },
+    "Checks for filter updates about once a day." : {
 
     },
     "Click Extensions." : {
@@ -161,13 +170,10 @@
     "Cordon Custom" : {
 
     },
-    "Cordon downloads filter list updates about once a day." : {
-
-    },
     "Cordon has five blockers: %@. If you use Safari profiles, turn them on for each profile." : {
 
     },
-    "Cordon has no account, no analytics and no tracking." : {
+    "Cordon only downloads the filter lists you turn on, directly from their publishers." : {
 
     },
     "Cordon Privacy" : {
@@ -201,9 +207,6 @@
 
     },
     "Fills in the rule field." : {
-
-    },
-    "Filter List Credits" : {
 
     },
     "Filter Lists" : {
@@ -244,6 +247,9 @@
 
     },
     "More" : {
+
+    },
+    "No account. No analytics. No tracking." : {
 
     },
     "No Allowed Websites" : {
@@ -333,7 +339,7 @@
     "Rules" : {
 
     },
-    "Safari applies Cordon's rules on your device. Cordon never sees the websites you visit." : {
+    "Safari applies rules on your device. Cordon never sees the sites you visit." : {
 
     },
     "Safari Blockers" : {
@@ -413,7 +419,7 @@
     "That isn't a website address." : {
 
     },
-    "The only network requests Cordon makes are downloads of the filter lists you turn on, straight from their publishers." : {
+    "The default filter lists are turned back on, and your custom rules and allowed websites are deleted." : {
 
     },
     "This build has no App Group, so Safari can't read Cordon's rules." : {
@@ -434,16 +440,10 @@
     "Turns off all blocking on a site." : {
 
     },
-    "Turns the default filter lists back on and removes your custom rules and allowed websites." : {
-
-    },
     "Unknown" : {
 
     },
     "Update Filters" : {
-
-    },
-    "Update Filters Automatically" : {
 
     },
     "Updated %@ · %@ rules" : {
@@ -459,16 +459,10 @@
     "Updating filter lists…" : {
 
     },
-    "Version" : {
-
-    },
     "Website" : {
 
     },
     "Website to allow" : {
-
-    },
-    "Your custom rules and allowed websites will be deleted." : {
 
     }
   },
