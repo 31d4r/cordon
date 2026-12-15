@@ -4,6 +4,7 @@ import SwiftUI
 /// Filter Lists: the four categories with real decisions, then one row that opens the
 /// language lists. Plain rows with a name and a toggle; sources live in Filter List Credits.
 struct FilterListsView: View {
+    @Environment(\.locale) private var locale
     @Environment(AppModel.self) private var model
 
     private static let topCategories: [FilterListCategory] = [.ads, .privacy, .annoyances, .security]
@@ -38,7 +39,7 @@ struct FilterListsView: View {
             }
         }
         .readableWidth()
-        .navigationTitle("Filter Lists")
+        .navigationTitle(locale.localized("Filter Lists"))
         .toolbar {
             if model.isUpdating {
                 ToolbarItem(placement: .primaryAction) {
@@ -51,7 +52,7 @@ struct FilterListsView: View {
 
     private var languagesValue: String {
         let count = FilterListCatalog.lists(in: .regional).filter(model.isListEnabled).count
-        return count == 0 ? String(localized: "None") : String(localized: "\(count) on")
+        return count == 0 ? locale.localized("None") : locale.localized("\(count) on")
     }
 }
 

@@ -52,7 +52,7 @@ struct LanguageListsView: View {
             }
         }
         .readableWidth()
-        .navigationTitle("Languages")
+        .navigationTitle(locale.localized("Languages"))
         #if os(iOS)
         .navigationBarTitleDisplayMode(.inline)
         #endif

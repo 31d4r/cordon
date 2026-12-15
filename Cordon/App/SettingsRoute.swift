@@ -4,4 +4,5 @@ import Foundation
 enum SettingsRoute: Hashable, Sendable {
     case about
     case credits
+    case language
 }

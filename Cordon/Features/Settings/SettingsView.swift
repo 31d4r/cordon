@@ -2,6 +2,8 @@ import SwiftUI
 
 struct SettingsView: View {
     @Environment(AppModel.self) private var model
+    @Environment(LanguageSettings.self) private var language
+    @Environment(\.locale) private var locale
     @State private var isConfirmingReset = false
 
     var body: some View {
@@ -10,6 +12,17 @@ struct SettingsView: View {
                 Toggle("Automatic Updates", isOn: automaticUpdatesBinding)
             } footer: {
                 Text("Checks for filter updates about once a day.")
+            }
+
+            Section {
+                NavigationLink(value: SettingsRoute.language) {
+                    LabeledContent {
+                        Text(verbatim: Locale.endonym(for: language.effectiveCode))
+                            .foregroundStyle(Color(.secondaryText))
+                    } label: {
+                        Text("Language")
+                    }
+                }
             }
 
             Section {
@@ -31,7 +44,7 @@ struct SettingsView: View {
             }
         }
         .readableWidth()
-        .navigationTitle("Settings")
+        .navigationTitle(locale.localized("Settings"))
         .confirmationDialog("Reset Cordon to its defaults?", isPresented: $isConfirmingReset, titleVisibility: .visible) {
             Button("Reset", role: .destructive) {
                 Task { await model.resetToDefaults() }

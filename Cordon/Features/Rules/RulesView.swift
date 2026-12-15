@@ -3,6 +3,7 @@ import SwiftUI
 
 /// The user's own rules, shown as a list. The stored text stays the source of truth.
 struct RulesView: View {
+    @Environment(\.locale) private var locale
     @Environment(AppModel.self) private var model
     @State private var showsAddRule = false
     @State private var showsTextEditor = false
@@ -18,7 +19,7 @@ struct RulesView: View {
             }
         }
         .readableWidth()
-        .navigationTitle("Rules")
+        .navigationTitle(locale.localized("Rules"))
         .toolbar {
             ToolbarItem(placement: .primaryAction) {
                 Button {
@@ -97,6 +98,7 @@ private struct RuleRow: View {
         VStack(alignment: .leading, spacing: DesignTokens.Spacing.xSmall) {
             Text(verbatim: entry.text)
                 .font(.body.monospaced())
+                .environment(\.layoutDirection, .leftToRight)
                 .foregroundStyle(entry.kind == .comment ? Color(.secondaryText) : Color.primary)
                 .textSelection(.enabled)
             if entry.kind == .unsupported {
@@ -112,6 +114,7 @@ private struct RuleRow: View {
 /// Adds one rule: a monospaced field, a quiet line saying what the rule does or why it
 /// can't be added, and tappable examples.
 private struct AddRuleSheet: View {
+    @Environment(\.locale) private var locale
     let onAdd: (String) -> Void
     @Environment(\.dismiss) private var dismiss
     @State private var input = ""
@@ -125,6 +128,7 @@ private struct AddRuleSheet: View {
                 Section {
                     TextField("Rule", text: $input, prompt: Text(verbatim: "||ads.example.com^"))
                         .font(.body.monospaced())
+                        .environment(\.layoutDirection, .leftToRight)
                         .autocorrectionDisabled()
                         #if os(iOS)
                         .textInputAutocapitalization(.never)
@@ -142,7 +146,7 @@ private struct AddRuleSheet: View {
                     example("@@||example.com^$document", "Turns off all blocking on a site.")
                 }
             }
-            .navigationTitle("Add Rule")
+            .navigationTitle(locale.localized("Add Rule"))
             #if os(iOS)
             .navigationBarTitleDisplayMode(.inline)
             #endif
@@ -175,7 +179,7 @@ private struct AddRuleSheet: View {
         case .validBadfilter:
             Text("Removes a matching rule.")
         case .valid(let rule):
-            Text(CustomRuleDescription.text(for: rule))
+            Text(CustomRuleDescription.text(for: rule, locale: locale))
         }
     }
 
@@ -186,6 +190,7 @@ private struct AddRuleSheet: View {
             VStack(alignment: .leading, spacing: DesignTokens.Spacing.xSmall) {
                 Text(verbatim: rule)
                     .font(.callout.monospaced())
+                    .environment(\.layoutDirection, .leftToRight)
                     .foregroundStyle(Color.primary)
                 Text(explanation)
                     .font(.footnote)
@@ -204,6 +209,7 @@ private struct AddRuleSheet: View {
 
 /// The full rules text for bulk editing and pasting. Done saves, Cancel discards.
 private struct RulesTextEditorSheet: View {
+    @Environment(\.locale) private var locale
     let onSave: (String) -> Void
     @Environment(\.dismiss) private var dismiss
     @State private var draft: String
@@ -217,13 +223,14 @@ private struct RulesTextEditorSheet: View {
         NavigationStack {
             TextEditor(text: $draft)
                 .font(.body.monospaced())
+                .environment(\.layoutDirection, .leftToRight)
                 .autocorrectionDisabled()
                 #if os(iOS)
                 .textInputAutocapitalization(.never)
                 #endif
                 .padding(.horizontal, DesignTokens.Spacing.small)
                 .accessibilityLabel("Custom rules, one rule per line")
-                .navigationTitle("Edit as Text")
+                .navigationTitle(locale.localized("Edit as Text"))
                 #if os(iOS)
                 .navigationBarTitleDisplayMode(.inline)
                 #endif

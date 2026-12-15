@@ -3,13 +3,16 @@ import SwiftUI
 @main
 struct CordonApp: App {
     @State private var model = AppModel.live()
+    @State private var language = LanguageSettings()
     @Environment(\.scenePhase) private var scenePhase
 
     var body: some Scene {
         WindowGroup {
             RootView()
                 .environment(model)
-                .environment(\.locale, AppLocale.current)
+                .environment(language)
+                .environment(\.locale, language.locale)
+                .environment(\.layoutDirection, language.layoutDirection)
                 .task { await model.start() }
                 #if os(macOS)
                 .task { await refreshBlockerStatesOnActivation() }
@@ -26,6 +29,7 @@ struct CordonApp: App {
         .onChange(of: scenePhase) { _, phase in
             switch phase {
             case .active:
+                language.reload()
                 Task { await model.refreshBlockerStates() }
             case .background:
                 #if os(iOS)

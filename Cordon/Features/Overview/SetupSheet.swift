@@ -3,6 +3,7 @@ import SwiftUI
 
 /// Sheet with the steps to turn Cordon's blockers on in Safari. Opened from the Overview hero.
 struct SetupSheet: View {
+    @Environment(\.locale) private var locale
     @Environment(\.dismiss) private var dismiss
 
     var body: some View {
@@ -10,7 +11,7 @@ struct SetupSheet: View {
             List {
                 SetupStepsView()
             }
-            .navigationTitle("Turn On Cordon in Safari")
+            .navigationTitle(locale.localized("Turn On Cordon in Safari"))
             #if os(iOS)
             .navigationBarTitleDisplayMode(.inline)
             #endif
@@ -82,7 +83,7 @@ struct SetupStepsFooter: View {
 
     private var blockerNames: String {
         BlockerBucket.allCases
-            .map { String(localized: $0.title) }
+            .map { locale.localized($0.title) }
             .formatted(.list(type: .and).locale(locale))
     }
 }
