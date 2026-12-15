@@ -7,14 +7,14 @@ struct SettingsView: View {
     var body: some View {
         List {
             Section {
-                Toggle("Update Filters Automatically", isOn: automaticUpdatesBinding)
+                Toggle("Automatic Updates", isOn: automaticUpdatesBinding)
             } footer: {
-                Text("Cordon downloads filter list updates about once a day.")
+                Text("Checks for filter updates about once a day.")
             }
 
             Section {
                 NavigationLink("About Cordon", value: SettingsRoute.about)
-                NavigationLink("Filter List Credits", value: SettingsRoute.credits)
+                NavigationLink("Acknowledgements", value: SettingsRoute.credits)
             }
 
             Section {
@@ -22,7 +22,12 @@ struct SettingsView: View {
                     isConfirmingReset = true
                 }
             } footer: {
-                Text("Turns the default filter lists back on and removes your custom rules and allowed websites.")
+                Text(verbatim: "Cordon \(AppVersion.marketing)")
+                    .font(.footnote)
+                    .foregroundStyle(Color(.secondaryText))
+                    .frame(maxWidth: .infinity)
+                    .multilineTextAlignment(.center)
+                    .padding(.top, DesignTokens.Spacing.large)
             }
         }
         .readableWidth()
@@ -32,7 +37,7 @@ struct SettingsView: View {
                 Task { await model.resetToDefaults() }
             }
         } message: {
-            Text("Your custom rules and allowed websites will be deleted.")
+            Text("The default filter lists are turned back on, and your custom rules and allowed websites are deleted.")
         }
     }
 
@@ -42,5 +47,12 @@ struct SettingsView: View {
         } set: { isEnabled in
             model.setAutomaticUpdates(isEnabled)
         }
+    }
+}
+
+/// The marketing version (CFBundleShortVersionString) only, never the build number.
+enum AppVersion {
+    static var marketing: String {
+        Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? ""
     }
 }
