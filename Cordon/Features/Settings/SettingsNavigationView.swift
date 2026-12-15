@@ -12,6 +12,7 @@ struct SettingsNavigationView: View {
                     case .about: AboutView()
                     case .credits: CreditsView()
                     case .language: LanguagePickerView()
+                    case .support: SupportView()
                     }
                 }
         }

@@ -4,6 +4,7 @@ import SwiftUI
 struct CordonApp: App {
     @State private var model = AppModel.live()
     @State private var language = LanguageSettings()
+    @State private var supportStore = SupportStore()
     @Environment(\.scenePhase) private var scenePhase
 
     var body: some Scene {
@@ -11,9 +12,14 @@ struct CordonApp: App {
             RootView()
                 .environment(model)
                 .environment(language)
+                .environment(supportStore)
                 .environment(\.locale, language.locale)
                 .environment(\.layoutDirection, language.layoutDirection)
                 .task { await model.start() }
+                .task {
+                    // Starts the StoreKit transaction listener and reads the Supporter entitlement.
+                    await supportStore.start()
+                }
                 #if os(macOS)
                 .task { await refreshBlockerStatesOnActivation() }
                 #endif

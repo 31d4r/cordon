@@ -1,0 +1,99 @@
+{
+  "identifier": "64C0D000",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "0.99",
+      "familyShareable": false,
+      "internalID": "64C0D001",
+      "localizations": [
+        {
+          "description": "A small tip to support Cordon.",
+          "displayName": "Small Tip",
+          "locale": "en_US"
+        },
+        {
+          "description": "Ein kleines Trinkgeld für Cordon.",
+          "displayName": "Kleines Trinkgeld",
+          "locale": "de_DE"
+        }
+      ],
+      "productID": "com.eldartutnjic.Cordon.tip.small",
+      "referenceName": "Small Tip",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "2.99",
+      "familyShareable": false,
+      "internalID": "64C0D002",
+      "localizations": [
+        {
+          "description": "A medium tip to support Cordon.",
+          "displayName": "Medium Tip",
+          "locale": "en_US"
+        },
+        {
+          "description": "Ein mittleres Trinkgeld für Cordon.",
+          "displayName": "Mittleres Trinkgeld",
+          "locale": "de_DE"
+        }
+      ],
+      "productID": "com.eldartutnjic.Cordon.tip.medium",
+      "referenceName": "Medium Tip",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "9.99",
+      "familyShareable": false,
+      "internalID": "64C0D003",
+      "localizations": [
+        {
+          "description": "A large tip to support Cordon.",
+          "displayName": "Large Tip",
+          "locale": "en_US"
+        },
+        {
+          "description": "Ein großes Trinkgeld für Cordon.",
+          "displayName": "Großes Trinkgeld",
+          "locale": "de_DE"
+        }
+      ],
+      "productID": "com.eldartutnjic.Cordon.tip.large",
+      "referenceName": "Large Tip",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "4.99",
+      "familyShareable": false,
+      "internalID": "64C0D004",
+      "localizations": [
+        {
+          "description": "Adds a thank-you line in Settings.",
+          "displayName": "Supporter",
+          "locale": "en_US"
+        },
+        {
+          "description": "Zeigt eine Dankeszeile in den Einstellungen.",
+          "displayName": "Unterstützer",
+          "locale": "de_DE"
+        }
+      ],
+      "productID": "com.eldartutnjic.Cordon.supporter",
+      "referenceName": "Supporter",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_applicationInternalID": "64C0D0AA",
+    "_developerTeamID": "89ZNTTCP5L",
+    "_failTransactionsEnabled": false,
+    "_locale": "de_AT",
+    "_storefront": "AUT",
+    "_storeKitErrors": []
+  },
+  "subscriptionGroups": [],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}
