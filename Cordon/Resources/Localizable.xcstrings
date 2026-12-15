@@ -1,17 +1,28 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "%lld of %lld blockers are on in Safari" : {
+    "%lld of %lld blockers on" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "new",
-            "value" : "%1$lld of %2$lld blockers are on in Safari"
+            "value" : "%1$lld of %2$lld blockers on"
+          }
+        }
+      }
+    },
+    "%lld of %lld rules used" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld rules used"
           }
         }
       }
     },
     "%lld rules" : {
+      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "variations" : {
@@ -33,7 +44,7 @@
         }
       }
     },
-    "%lld." : {
+    "%lld rules were left out because this blocker reached Safari's limit. Turn off a list to make room." : {
 
     },
     "About Cordon" : {
@@ -58,6 +69,9 @@
     "Ads" : {
 
     },
+    "All 5 blockers on in Safari" : {
+
+    },
     "Allowed Websites" : {
 
     },
@@ -65,9 +79,6 @@
 
     },
     "Annoyances" : {
-
-    },
-    "Blocking is paused" : {
 
     },
     "Blocks a domain and its subdomains." : {
@@ -82,6 +93,15 @@
     "Blocks trackers and analytics that follow you across websites." : {
 
     },
+    "Capacity" : {
+
+    },
+    "Check Cordon in Safari settings" : {
+
+    },
+    "Checking" : {
+
+    },
     "Click Extensions." : {
 
     },
@@ -89,15 +109,6 @@
 
     },
     "Cordon Annoyances" : {
-
-    },
-    "Cordon Custom" : {
-
-    },
-    "Cordon Privacy" : {
-
-    },
-    "Cordon Security" : {
 
     },
     "Cordon couldn't change the pause setting. Try again." : {
@@ -112,6 +123,9 @@
     "Cordon couldn't save your settings. Try again." : {
 
     },
+    "Cordon Custom" : {
+
+    },
     "Cordon doesn't block anything on these websites or their subdomains." : {
 
     },
@@ -124,13 +138,25 @@
     "Cordon has no account, no analytics and no tracking." : {
 
     },
+    "Cordon Privacy" : {
+
+    },
+    "Cordon Security" : {
+
+    },
+    "Custom" : {
+
+    },
     "Custom rules" : {
 
     },
-    "Each blocker holds up to 150,000 rules, so Cordon spreads its rules across five." : {
+    "Done" : {
 
     },
     "Enter a domain such as example.com." : {
+
+    },
+    "example.com" : {
 
     },
     "Examples" : {
@@ -143,9 +169,6 @@
 
     },
     "Filter Lists" : {
-
-    },
-    "Filter Updates" : {
 
     },
     "Filter lists are maintained by their authors and used under their own licenses." : {
@@ -166,19 +189,19 @@
     "In the menu bar, choose Safari > Settings." : {
 
     },
-    "Last Updated" : {
-
-    },
     "Last download failed" : {
 
     },
     "No Allowed Websites" : {
 
     },
-    "OK" : {
+    "No lists on" : {
 
     },
     "Off" : {
+
+    },
+    "OK" : {
 
     },
     "On" : {
@@ -202,19 +225,22 @@
     "Overview" : {
 
     },
+    "Partly On" : {
+
+    },
     "Pause Blocking" : {
+
+    },
+    "Paused" : {
 
     },
     "Privacy" : {
 
     },
-    "Protection is off" : {
+    "Protected" : {
 
     },
-    "Protection is on" : {
-
-    },
-    "Protection is partly on" : {
+    "Reading Safari settings" : {
 
     },
     "Regional" : {
@@ -232,19 +258,22 @@
     "Reset to Defaults" : {
 
     },
+    "Resume" : {
+
+    },
     "Rules" : {
-
-    },
-    "Rules in Safari" : {
-
-    },
-    "Safari Blockers" : {
 
     },
     "Safari applies Cordon's rules on your device. Cordon never sees the websites you visit." : {
 
     },
+    "Safari Blockers" : {
+
+    },
     "Safari didn't accept the new rules. Make sure the Cordon blockers are turned on in Safari." : {
+
+    },
+    "Safari loads pages without Cordon's rules" : {
 
     },
     "Save" : {
@@ -259,16 +288,38 @@
     "Settings" : {
 
     },
+    "Shows how to turn on the Cordon blockers in Safari." : {
+
+    },
     "Some filter lists couldn't be downloaded. Cordon is using the last copy it saved." : {
+
+    },
+    "Some lists exceed Safari's limit." : {
+
+    },
+    "Status in Safari" : {
+
+    },
+    "Status unavailable in Simulator" : {
+
+    },
+    "Step %lld, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Step %1$lld, %2$@"
+          }
+        }
+      }
+    },
+    "Tap a Cordon blocker, then turn on Allow Extension." : {
 
     },
     "Tap Apps, then tap Safari." : {
 
     },
     "Tap Extensions." : {
-
-    },
-    "Tap a Cordon blocker, then turn on Allow Extension." : {
 
     },
     "That isn't a website address" : {
@@ -283,6 +334,12 @@
     "Turn On Cordon in Safari" : {
 
     },
+    "Turn on Cordon in Safari settings" : {
+
+    },
+    "Turn On in Safari" : {
+
+    },
     "Turns off all blocking on a site." : {
 
     },
@@ -292,11 +349,21 @@
     "Unknown" : {
 
     },
+    "Update Filters" : {
+
+    },
     "Update Filters Automatically" : {
 
     },
-    "Update Filters Now" : {
-
+    "Updated %@ · %@ rules" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Updated %1$@ · %2$@ rules"
+          }
+        }
+      }
     },
     "Updating filter lists…" : {
 
@@ -307,13 +374,7 @@
     "Website to allow" : {
 
     },
-    "While paused, Safari loads every page without Cordon's rules." : {
-
-    },
     "Your custom rules and allowed websites will be deleted." : {
-
-    },
-    "example.com" : {
 
     }
   },
