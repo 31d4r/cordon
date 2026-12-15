@@ -4,6 +4,16 @@ import Testing
 
 @Suite("Catalog and settings")
 struct CatalogAndSettingsTests {
+    @Test func extensionIdentifiersHaveOneSegmentAfterTheAppID() {
+        let appID = "com.eldartutnjic.Cordon"
+        for bucket in BlockerBucket.allCases {
+            let identifier = bucket.extensionIdentifier(appBundleIdentifier: appID)
+            let suffix = String(identifier.dropFirst(appID.count))
+            #expect(suffix == ".\(bucket.extensionSuffix)")
+            #expect(!bucket.extensionSuffix.contains("."))
+        }
+    }
+
     @Test func catalogIDsAreUniqueAndHTTPS() {
         let ids = FilterListCatalog.all.map(\.id)
         #expect(Set(ids).count == ids.count)
