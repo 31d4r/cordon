@@ -1,6 +1,9 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "%@ and its subdomains" : {
+
+    },
     "%lld of %lld blockers on" : {
       "localizations" : {
         "en" : {
@@ -25,7 +28,6 @@
 
     },
     "%lld rules" : {
-      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "variations" : {
@@ -53,20 +55,19 @@
     "About Cordon" : {
 
     },
-    "Active: %lld. Not supported in Safari: %lld." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "new",
-            "value" : "Active: %1$lld. Not supported in Safari: %2$lld."
-          }
-        }
-      }
-    },
     "Add" : {
 
     },
     "Add a website above if Cordon breaks it." : {
+
+    },
+    "Add one rule at a time, or use Edit as Text for several." : {
+
+    },
+    "Add Rule" : {
+
+    },
+    "Add your own rules to block, hide or allow things the filter lists don't cover." : {
 
     },
     "Ads" : {
@@ -84,10 +85,22 @@
     "Allowlist" : {
 
     },
+    "Allows %@" : {
+
+    },
+    "Allows everything on %@" : {
+
+    },
     "Annoyances" : {
 
     },
+    "Blocks %@" : {
+
+    },
     "Blocks a domain and its subdomains." : {
+
+    },
+    "Cancel" : {
 
     },
     "Capacity" : {
@@ -144,19 +157,28 @@
     "Custom" : {
 
     },
-    "Custom rules" : {
+    "Custom rules, one rule per line" : {
 
     },
     "Done" : {
 
     },
+    "Edit as Text" : {
+
+    },
     "Enter a domain such as example.com." : {
+
+    },
+    "every request" : {
 
     },
     "example.com" : {
 
     },
     "Examples" : {
+
+    },
+    "Fills in the rule field." : {
 
     },
     "Filter List Credits" : {
@@ -174,6 +196,19 @@
     "Go back and repeat step 4 for each Cordon blocker." : {
 
     },
+    "Hides %@ on %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Hides %1$@ on %2$@"
+          }
+        }
+      }
+    },
+    "Hides %@ on every site" : {
+
+    },
     "Hides elements matching a CSS selector on one site." : {
 
     },
@@ -186,13 +221,22 @@
     "May break some websites." : {
 
     },
+    "More" : {
+
+    },
     "No Allowed Websites" : {
+
+    },
+    "No Custom Rules" : {
 
     },
     "No lists on" : {
 
     },
     "None" : {
+
+    },
+    "Not supported in Safari" : {
 
     },
     "Off" : {
@@ -204,7 +248,7 @@
     "On" : {
 
     },
-    "One Rule per Line" : {
+    "One rule, in Adblock Plus syntax." : {
 
     },
     "Open Safari Extensions Settings" : {
@@ -246,6 +290,9 @@
     "Remove" : {
 
     },
+    "Removes a matching rule." : {
+
+    },
     "Reset" : {
 
     },
@@ -258,6 +305,9 @@
     "Resume" : {
 
     },
+    "Rule" : {
+
+    },
     "Rules" : {
 
     },
@@ -267,13 +317,13 @@
     "Safari Blockers" : {
 
     },
+    "Safari can't use this kind of rule." : {
+
+    },
     "Safari didn't accept the new rules. Make sure the Cordon blockers are turned on in Safari." : {
 
     },
     "Safari loads pages without Cordon's rules" : {
-
-    },
-    "Save" : {
 
     },
     "Search Languages" : {
@@ -313,6 +363,19 @@
         }
       }
     },
+    "Stops hiding %@" : {
+
+    },
+    "Stops hiding %@ on %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Stops hiding %1$@ on %2$@"
+          }
+        }
+      }
+    },
     "Suggested" : {
 
     },
@@ -332,6 +395,9 @@
 
     },
     "This build has no App Group, so Safari can't read Cordon's rules." : {
+
+    },
+    "This is a comment, not a rule." : {
 
     },
     "Turn On Cordon in Safari" : {
