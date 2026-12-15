@@ -21,6 +21,9 @@
         }
       }
     },
+    "%lld on" : {
+
+    },
     "%lld rules" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -72,6 +75,9 @@
     "All 5 blockers on in Safari" : {
 
     },
+    "All Languages" : {
+
+    },
     "Allowed Websites" : {
 
     },
@@ -82,15 +88,6 @@
 
     },
     "Blocks a domain and its subdomains." : {
-
-    },
-    "Blocks ads and ad servers." : {
-
-    },
-    "Blocks known malware and phishing websites." : {
-
-    },
-    "Blocks trackers and analytics that follow you across websites." : {
 
     },
     "Capacity" : {
@@ -162,9 +159,6 @@
     "Examples" : {
 
     },
-    "Extra ad blocking for websites in a specific language. Turn on the ones you read." : {
-
-    },
     "Filter List Credits" : {
 
     },
@@ -180,22 +174,25 @@
     "Go back and repeat step 4 for each Cordon blocker." : {
 
     },
-    "Hides cookie banners, social widgets and pop-ups. Can break some websites." : {
-
-    },
     "Hides elements matching a CSS selector on one site." : {
 
     },
     "In the menu bar, choose Safari > Settings." : {
 
     },
-    "Last download failed" : {
+    "Languages" : {
+
+    },
+    "May break some websites." : {
 
     },
     "No Allowed Websites" : {
 
     },
     "No lists on" : {
+
+    },
+    "None" : {
 
     },
     "Off" : {
@@ -279,6 +276,9 @@
     "Save" : {
 
     },
+    "Search Languages" : {
+
+    },
     "Security" : {
 
     },
@@ -312,6 +312,9 @@
           }
         }
       }
+    },
+    "Suggested" : {
+
     },
     "Tap a Cordon blocker, then turn on Allow Extension." : {
 
