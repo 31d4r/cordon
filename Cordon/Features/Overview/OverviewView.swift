@@ -64,7 +64,7 @@ struct OverviewView: View {
             }
         }
         .readableWidth()
-        .navigationTitle("Overview")
+        .navigationTitle(locale.localized("Overview"))
         .refreshable {
             await model.updateFilters()
         }
@@ -91,7 +91,7 @@ struct OverviewView: View {
         VStack(alignment: .leading, spacing: DesignTokens.Spacing.xSmall) {
             if let report = model.report {
                 TimelineView(.periodic(from: .now, by: 60)) { context in
-                    Text("Updated \(DisplayFormat(locale: locale).relative(report.date, to: context.date)) · \(report.totalRuleCount.formatted(.number.locale(locale))) rules")
+                    Text("Updated \(DisplayFormat(locale: locale).relative(report.date, to: context.date)) · \(ruleCountText(report.totalRuleCount))")
                 }
             } else {
                 Text("Filter lists haven't been downloaded yet.")
@@ -105,6 +105,13 @@ struct OverviewView: View {
         }
         .font(.footnote)
         .foregroundStyle(Color(.secondaryText))
+    }
+
+    /// The rule count with its plural form, formatted for the app language.
+    private func ruleCountText(_ count: Int) -> String {
+        var resource = LocalizedStringResource("\(count) rules")
+        resource.locale = locale
+        return String(localized: resource)
     }
 
     @ViewBuilder
@@ -123,8 +130,8 @@ struct OverviewView: View {
 
     private func stateText(_ state: BlockerState) -> String {
         switch state {
-        case .enabled: String(localized: "On")
-        case .disabled: String(localized: "Off")
+        case .enabled: locale.localized("On")
+        case .disabled: locale.localized("Off")
         case .unknown: "—"
         }
     }

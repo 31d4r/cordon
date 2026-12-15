@@ -11,6 +11,7 @@ struct SettingsNavigationView: View {
                     switch route {
                     case .about: AboutView()
                     case .credits: CreditsView()
+                    case .language: LanguagePickerView()
                     }
                 }
         }

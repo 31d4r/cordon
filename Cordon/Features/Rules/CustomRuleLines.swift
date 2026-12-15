@@ -99,16 +99,16 @@ enum CustomRuleCheck: Equatable {
 
 /// Short, plain descriptions of what a rule does.
 enum CustomRuleDescription {
-    static func text(for rule: FilterRule) -> LocalizedStringResource {
+    static func text(for rule: FilterRule, locale: Locale) -> LocalizedStringResource {
         switch rule {
         case .cosmetic(let cosmetic):
-            let sites = list(cosmetic.includedDomains)
+            let sites = list(cosmetic.includedDomains, locale: locale)
             if cosmetic.isException {
                 return sites.isEmpty ? "Stops hiding \(cosmetic.selector)" : "Stops hiding \(cosmetic.selector) on \(sites)"
             }
             return sites.isEmpty ? "Hides \(cosmetic.selector) on every site" : "Hides \(cosmetic.selector) on \(sites)"
         case .network(let network):
-            let target = target(of: network.pattern)
+            let target = target(of: network.pattern, locale: locale)
             if network.isException {
                 if network.isDocumentWide {
                     return "Allows everything on \(target)"
@@ -120,22 +120,22 @@ enum CustomRuleDescription {
     }
 
     /// Turns a pattern into words: a domain anchor pattern becomes "domain and its subdomains".
-    private static func target(of pattern: String) -> String {
+    private static func target(of pattern: String, locale: Locale) -> String {
         var p = pattern
         if p.hasPrefix("||") {
             p.removeFirst(2)
             if p.hasSuffix("^") { p.removeLast() }
             if !p.isEmpty, !p.contains("*"), !p.contains("/") {
-                return String(localized: "\(p) and its subdomains")
+                return locale.localized("\(p) and its subdomains")
             }
             return p.isEmpty ? pattern : p
         }
         if p.hasPrefix("|") { p.removeFirst() }
         if p.hasSuffix("|") { p.removeLast() }
-        return p.isEmpty ? String(localized: "every request") : p
+        return p.isEmpty ? locale.localized("every request") : p
     }
 
-    private static func list(_ domains: [String]) -> String {
-        domains.formatted(.list(type: .and).locale(AppLocale.current))
+    private static func list(_ domains: [String], locale: Locale) -> String {
+        domains.formatted(.list(type: .and).locale(locale))
     }
 }

@@ -4,6 +4,7 @@ import SwiftUI
 /// Names every filter list and links to its source, grouped by category like Filter Lists.
 /// Each list is maintained by its authors and used under its own license.
 struct CreditsView: View {
+    @Environment(\.locale) private var locale
     var body: some View {
         List {
             ForEach(FilterListCategory.allCases) { category in
@@ -14,6 +15,7 @@ struct CreditsView: View {
                                 Text(verbatim: list.name)
                                     .foregroundStyle(Color.primary)
                                 Text(verbatim: list.url.host() ?? "")
+                                    .environment(\.layoutDirection, .leftToRight)
                                     .font(.footnote)
                                     .foregroundStyle(Color(.secondaryText))
                             }
@@ -30,6 +32,6 @@ struct CreditsView: View {
             }
         }
         .readableWidth()
-        .navigationTitle("Acknowledgements")
+        .navigationTitle(locale.localized("Acknowledgements"))
     }
 }

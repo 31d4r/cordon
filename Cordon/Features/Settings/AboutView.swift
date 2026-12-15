@@ -2,6 +2,7 @@ import SwiftUI
 
 /// About Cordon: the privacy summary as three short plain rows.
 struct AboutView: View {
+    @Environment(\.locale) private var locale
     var body: some View {
         List {
             Section("Privacy") {
@@ -11,6 +12,6 @@ struct AboutView: View {
             }
         }
         .readableWidth()
-        .navigationTitle("About Cordon")
+        .navigationTitle(locale.localized("About Cordon"))
     }
 }

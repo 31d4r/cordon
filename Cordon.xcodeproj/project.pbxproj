@@ -152,6 +152,31 @@
 			path = Cordon;
 			sourceTree = "<group>";
 		};
+		41E0442092BA98D688D3AFCB /* ContentBlockerInfo/Ads */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ContentBlockerInfo/Ads;
+			sourceTree = "<group>";
+		};
+		860EDC758606B577E87331B8 /* ContentBlockerInfo/Privacy */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ContentBlockerInfo/Privacy;
+			sourceTree = "<group>";
+		};
+		1D9F2BFEFC87A0483F957E1D /* ContentBlockerInfo/Annoyances */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ContentBlockerInfo/Annoyances;
+			sourceTree = "<group>";
+		};
+		DB3A8AFC435931E22BAD6B8A /* ContentBlockerInfo/Security */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ContentBlockerInfo/Security;
+			sourceTree = "<group>";
+		};
+		69424C3E8DA142D03035C877 /* ContentBlockerInfo/Custom */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ContentBlockerInfo/Custom;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -212,6 +237,11 @@
 				9FCEB557F2006889B890B314 /* CordonCore */,
 				B8B9B9223DE1F8A9FE08278E /* Cordon */,
 				B6413AAB96F4A667D9ADFB63 /* ContentBlocker */,
+				41E0442092BA98D688D3AFCB /* ContentBlockerInfo/Ads */,
+				860EDC758606B577E87331B8 /* ContentBlockerInfo/Privacy */,
+				1D9F2BFEFC87A0483F957E1D /* ContentBlockerInfo/Annoyances */,
+				DB3A8AFC435931E22BAD6B8A /* ContentBlockerInfo/Security */,
+				69424C3E8DA142D03035C877 /* ContentBlockerInfo/Custom */,
 				86024CAD1E83101D97359D73 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -246,6 +276,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				B6413AAB96F4A667D9ADFB63 /* ContentBlocker */,
+				69424C3E8DA142D03035C877 /* ContentBlockerInfo/Custom */,
 			);
 			name = CordonBlockerCustom;
 			packageProductDependencies = (
@@ -269,6 +300,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				B6413AAB96F4A667D9ADFB63 /* ContentBlocker */,
+				41E0442092BA98D688D3AFCB /* ContentBlockerInfo/Ads */,
 			);
 			name = CordonBlockerAds;
 			packageProductDependencies = (
@@ -292,6 +324,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				B6413AAB96F4A667D9ADFB63 /* ContentBlocker */,
+				1D9F2BFEFC87A0483F957E1D /* ContentBlockerInfo/Annoyances */,
 			);
 			name = CordonBlockerAnnoyances;
 			packageProductDependencies = (
@@ -315,6 +348,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				B6413AAB96F4A667D9ADFB63 /* ContentBlocker */,
+				DB3A8AFC435931E22BAD6B8A /* ContentBlockerInfo/Security */,
 			);
 			name = CordonBlockerSecurity;
 			packageProductDependencies = (
@@ -338,6 +372,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				B6413AAB96F4A667D9ADFB63 /* ContentBlocker */,
+				860EDC758606B577E87331B8 /* ContentBlockerInfo/Privacy */,
 			);
 			name = CordonBlockerPrivacy;
 			packageProductDependencies = (
@@ -412,6 +447,17 @@
 			knownRegions = (
 				en,
 				Base,
+				ar,
+				bs,
+				de,
+				es,
+				fr,
+				it,
+				ja,
+				ko,
+				"pt-BR",
+				ru,
+				"zh-Hans",
 			);
 			mainGroup = 2B731CEFC6751AAE0EC69B98;
 			minimizedProjectReferenceProxies = 1;

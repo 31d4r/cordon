@@ -3,6 +3,7 @@ import SwiftUI
 
 /// Websites where Cordon blocks nothing, shown as a plain list like the Rules tab.
 struct AllowlistView: View {
+    @Environment(\.locale) private var locale
     @Environment(AppModel.self) private var model
     @State private var showsAddWebsite = false
     @State private var confirmsRemoveAll = false
@@ -18,7 +19,7 @@ struct AllowlistView: View {
             }
         }
         .readableWidth()
-        .navigationTitle("Allowlist")
+        .navigationTitle(locale.localized("Allowlist"))
         .toolbar {
             ToolbarItem(placement: .primaryAction) {
                 Button {
@@ -56,6 +57,7 @@ struct AllowlistView: View {
             Section {
                 ForEach(domains, id: \.self) { domain in
                     Text(verbatim: domain)
+                        .environment(\.layoutDirection, .leftToRight)
                 }
                 .onDelete { offsets in
                     model.removeAllowlistDomains(offsets.map { domains[$0] })
@@ -81,6 +83,7 @@ struct AllowlistView: View {
 /// Adds one allowed website: a URL field and a quiet line with the normalized domain,
 /// or why it can't be added.
 private struct AddWebsiteSheet: View {
+    @Environment(\.locale) private var locale
     private enum Check: Equatable {
         case empty
         case invalid
@@ -109,6 +112,7 @@ private struct AddWebsiteSheet: View {
             List {
                 Section {
                     TextField("Website", text: $input, prompt: Text(verbatim: "example.com"))
+                        .environment(\.layoutDirection, .leftToRight)
                         .autocorrectionDisabled()
                         #if os(iOS)
                         .textInputAutocapitalization(.never)
@@ -122,7 +126,7 @@ private struct AddWebsiteSheet: View {
                     feedback
                 }
             }
-            .navigationTitle("Add Website")
+            .navigationTitle(locale.localized("Add Website"))
             #if os(iOS)
             .navigationBarTitleDisplayMode(.inline)
             #endif

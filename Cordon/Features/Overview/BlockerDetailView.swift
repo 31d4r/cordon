@@ -67,7 +67,7 @@ struct BlockerDetailView: View {
             }
         }
         .readableWidth()
-        .navigationTitle(Text(bucket.shortTitle))
+        .navigationTitle(locale.localized(bucket.shortTitle))
         #if os(iOS)
         .navigationBarTitleDisplayMode(.inline)
         #endif
