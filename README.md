@@ -1,7 +1,7 @@
 # Cordon
 
 <p align="center">
-  <img src="images/logo.png" width="128" height="128" alt="Cordon logo">
+  <img src="images/cordon-appstore-assets/header-3840x1646.png" alt="Cordon, the minimalist ad blocker for Safari, shown on iPhone and iPad">
 </p>
 
 Cordon blocks ads, trackers and malicious sites in Safari on iPhone, iPad and Mac. It turns well-known public filter lists into Safari content blockers. Safari applies the rules on your device, so Cordon never sees the pages you visit.
