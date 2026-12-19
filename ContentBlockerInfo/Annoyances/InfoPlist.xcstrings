@@ -70,6 +70,16 @@
           }
         }
       }
+    },
+    "NSHumanReadableDescription" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Blocks unwanted content in Safari."
+          }
+        }
+      }
     }
   },
   "version" : "1.0"
