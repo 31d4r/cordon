@@ -4,6 +4,8 @@
 <dict>
 	<key>CordonBucket</key>
 	<string>$(CORDON_BUCKET)</string>
+	<key>NSHumanReadableDescription</key>
+	<string>Blocks unwanted content in Safari.</string>
 	<key>NSExtension</key>
 	<dict>
 		<key>NSExtensionPointIdentifier</key>
