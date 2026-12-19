@@ -57,8 +57,7 @@ final class AppModel {
 
     // MARK: - Lifecycle
 
-    /// Called from each window's `.task`. The first call prepares and updates; on macOS
-    /// the call also keeps the periodic check alive for as long as a window is open.
+    /// On macOS the app delegate keeps periodic checks alive even without an open window.
     func start() async {
         if !hasStarted {
             hasStarted = true

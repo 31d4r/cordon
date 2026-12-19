@@ -4,7 +4,11 @@ import SwiftUI
 struct OverviewView: View {
     @Environment(AppModel.self) private var model
     @Environment(\.locale) private var locale
-    @State private var showsSetup = false
+    @Environment(AppRouter.self) private var router
+    #if os(macOS)
+    @Environment(\.openWindow) private var openWindow
+    var inMenuBar = false
+    #endif
     /// Counts finished updates that had no problem, to trigger success feedback.
     @State private var successfulUpdates = 0
 
@@ -17,11 +21,24 @@ struct OverviewView: View {
     }
 
     var body: some View {
-        List {
+        #if os(macOS)
+        if inMenuBar {
+            menuBarContent
+        } else {
+            overview
+        }
+        #else
+        overview
+        #endif
+    }
+
+    private var overview: some View {
+        @Bindable var router = router
+        return List {
             Section {
                 ProtectionHeroView(
                     summary: summary,
-                    showSetup: { showsSetup = true },
+                    showSetup: { router.showsSetup = true },
                     resume: { Task { await model.setPaused(false) } }
                 )
                 .listRowBackground(Color.clear)
@@ -33,12 +50,7 @@ struct OverviewView: View {
                     NavigationLink {
                         BlockerDetailView(bucket: bucket)
                     } label: {
-                        LabeledContent {
-                            Text(stateText(model.blockerStates[bucket] ?? .unknown))
-                                .foregroundStyle(Color(.secondaryText))
-                        } label: {
-                            Text(bucket.shortTitle)
-                        }
+                        blockerRow(bucket)
                     }
                     .accessibilityValue(stateName(model.blockerStates[bucket] ?? .unknown))
                 }
@@ -74,7 +86,7 @@ struct OverviewView: View {
             }
         }
         .sensoryFeedback(.success, trigger: successfulUpdates)
-        .sheet(isPresented: $showsSetup) {
+        .sheet(isPresented: $router.showsSetup) {
             SetupSheet()
         }
         .onChange(of: model.isUpdating) { wasUpdating, isUpdating in
@@ -83,6 +95,79 @@ struct OverviewView: View {
             }
         }
     }
+
+    private func blockerRow(_ bucket: BlockerBucket) -> some View {
+        LabeledContent {
+            Text(stateText(model.blockerStates[bucket] ?? .unknown))
+                .foregroundStyle(Color(.secondaryText))
+                #if os(macOS)
+                .frame(maxWidth: inMenuBar ? .infinity : nil, alignment: .trailing)
+                #endif
+        } label: {
+            Text(bucket.shortTitle)
+        }
+        .accessibilityValue(stateName(model.blockerStates[bucket] ?? .unknown))
+    }
+
+    #if os(macOS)
+    private var menuBarContent: some View {
+        VStack(alignment: .leading, spacing: DesignTokens.Spacing.medium) {
+            HStack {
+                Text("Cordon").font(.headline)
+                Spacer()
+                updateToolbarButton.labelStyle(.iconOnly)
+            }
+
+            ProtectionHeroView(
+                summary: summary,
+                showSetup: { showMainWindow(.overview) },
+                resume: { Task { await model.setPaused(false) } },
+                compact: true
+            )
+
+            VStack(alignment: .leading, spacing: DesignTokens.Spacing.small) {
+                Text("Safari Blockers")
+                    .font(.subheadline.bold())
+                    .foregroundStyle(Color(.secondaryText))
+                ForEach(BlockerBucket.allCases) { bucket in
+                    Divider()
+                    blockerRow(bucket)
+                }
+                if droppedAnywhere {
+                    Text("Some lists exceed Safari's limit.").font(.footnote)
+                }
+                updateFootnote
+            }
+
+            if model.showsPauseToggle {
+                Toggle("Pause Blocking", isOn: pausedBinding)
+                    .toggleStyle(.switch)
+            }
+
+            Divider()
+            HStack {
+                Button("Settings", systemImage: "gearshape") { showMainWindow(.settings) }
+                    .labelStyle(.titleAndIcon)
+                Spacer()
+                Button("Quit") { NSApp.terminate(nil) }
+                    .keyboardShortcut("q")
+            }
+        }
+        .buttonStyle(.borderless)
+        .padding(DesignTokens.Spacing.large)
+        .frame(width: 340)
+        .fixedSize(horizontal: false, vertical: true)
+        .task { await model.refreshBlockerStates() }
+    }
+
+    private func showMainWindow(_ tab: AppTab) {
+        router.selectedTab = tab
+        router.settingsPath = []
+        router.showsSetup = tab == .overview
+        openWindow(id: "main")
+        NSApp.activate()
+    }
+    #endif
 
     /// The only updating indicator besides the toolbar spinner is none: while updating the
     /// toolbar shows a ProgressView, and this line keeps showing the last update.

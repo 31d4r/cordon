@@ -5,6 +5,9 @@ struct SettingsView: View {
     @Environment(LanguageSettings.self) private var language
     @Environment(SupportStore.self) private var store
     @Environment(\.locale) private var locale
+    #if os(macOS)
+    @Environment(MenuBarSettings.self) private var menuBar
+    #endif
     @State private var isConfirmingReset = false
 
     var body: some View {
@@ -14,6 +17,16 @@ struct SettingsView: View {
             } footer: {
                 Text("Checks for filter updates about once a day.")
             }
+
+            #if os(macOS)
+            Section {
+                @Bindable var menuBar = menuBar
+                Toggle("Show in Menu Bar", isOn: $menuBar.isEnabled)
+                    .toggleStyle(.checkbox)
+            } footer: {
+                Text("Hide Cordon from the Dock and access it from the menu bar.")
+            }
+            #endif
 
             Section {
                 NavigationLink(value: SettingsRoute.language) {

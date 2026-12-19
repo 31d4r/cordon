@@ -41,6 +41,7 @@ struct ProtectionHeroView: View {
     let summary: ProtectionSummary
     let showSetup: () -> Void
     let resume: () -> Void
+    var compact = false
 
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @ScaledMetric(relativeTo: .largeTitle) private var shieldSize = 60
@@ -49,14 +50,14 @@ struct ProtectionHeroView: View {
         VStack(spacing: DesignTokens.Spacing.large) {
             VStack(spacing: DesignTokens.Spacing.medium) {
                 Image(systemName: symbol)
-                    .font(.system(size: shieldSize))
+                    .font(.system(size: compact ? shieldSize * 0.6 : shieldSize))
                     .foregroundStyle(summary == .protected ? Color(.accent) : Color(.secondaryText))
                     .contentTransition(reduceMotion ? .opacity : .symbolEffect(.replace))
                     .accessibilityHidden(true)
 
                 VStack(spacing: DesignTokens.Spacing.xSmall) {
                     Text(headline)
-                        .font(.largeTitle.weight(.bold))
+                        .font(compact ? .title2.bold() : .largeTitle.bold())
                     Text(subtitle)
                         .font(.subheadline)
                         .foregroundStyle(Color(.secondaryText))
@@ -67,10 +68,17 @@ struct ProtectionHeroView: View {
                 .accessibilityAddTraits(.isHeader)
             }
 
-            primaryAction
+            if compact {
+                primaryAction
+                    .buttonStyle(.borderless)
+                    .padding(.vertical, DesignTokens.Spacing.xSmall)
+                    .background(Color(.accent).opacity(0.14), in: Capsule())
+            } else {
+                primaryAction.primaryActionButton()
+            }
         }
         .frame(maxWidth: .infinity)
-        .padding(.vertical, DesignTokens.Spacing.xLarge)
+        .padding(.vertical, compact ? DesignTokens.Spacing.xSmall : DesignTokens.Spacing.xLarge)
         .animation(reduceMotion ? nil : .snappy(duration: 0.35), value: summary)
     }
 
@@ -81,13 +89,11 @@ struct ProtectionHeroView: View {
             Button(action: showSetup) {
                 PrimaryActionLabel("Turn On in Safari")
             }
-            .primaryActionButton()
             .accessibilityHint("Shows how to turn on the Cordon blockers in Safari.")
         case .paused:
             Button(action: resume) {
                 PrimaryActionLabel("Resume")
             }
-            .primaryActionButton()
         case .checking, .protected:
             EmptyView()
         }

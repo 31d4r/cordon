@@ -2,6 +2,41 @@ import SwiftUI
 
 @main
 struct CordonApp: App {
+    #if os(macOS)
+    @NSApplicationDelegateAdaptor(MacAppDelegate.self) private var app
+
+    var body: some Scene {
+        @Bindable var menuBar = app.menuBar
+        Window("Cordon", id: "main") {
+            RootView(router: app.router)
+                .dismissalConfirmationDialog("Keep Cordon in the menu bar?", shouldPresent: menuBar.choice == nil) {
+                    Button("Move to Menu Bar") { menuBar.isEnabled = true }
+                    Button("Keep in Dock") { menuBar.isEnabled = false }
+                } message: {
+                    Text("Hide Cordon from the Dock and access it from the menu bar.")
+                }
+                .environment(menuBar)
+                .environment(app.model)
+                .environment(app.language)
+                .environment(app.supportStore)
+                .environment(\.locale, app.language.locale)
+                .environment(\.layoutDirection, app.language.layoutDirection)
+        }
+        .defaultSize(width: 920, height: 640)
+        .defaultLaunchBehavior(menuBar.isEnabled ? .suppressed : .presented)
+        .restorationBehavior(menuBar.isEnabled ? .disabled : .automatic)
+
+        MenuBarExtra("Cordon", systemImage: "shield.lefthalf.filled", isInserted: $menuBar.isEnabled) {
+            OverviewView(inMenuBar: true)
+                .environment(app.model)
+                .environment(app.router)
+                .environment(\.locale, app.language.locale)
+                .environment(\.layoutDirection, app.language.layoutDirection)
+                .tint(Color(.accent))
+        }
+        .menuBarExtraStyle(.window)
+    }
+    #else
     @State private var model = AppModel.live()
     @State private var language = LanguageSettings()
     @State private var supportStore = SupportStore()
@@ -20,41 +55,22 @@ struct CordonApp: App {
                     // Starts the StoreKit transaction listener and reads the Supporter entitlement.
                     await supportStore.start()
                 }
-                #if os(macOS)
-                .task { await refreshBlockerStatesOnActivation() }
-                #endif
         }
-        #if os(macOS)
-        .defaultSize(width: 920, height: 640)
-        #endif
-        #if os(iOS)
         .backgroundTask(.appRefresh(BackgroundRefresh.taskIdentifier)) { [model] in
             await model.performBackgroundRefresh()
         }
-        #endif
         .onChange(of: scenePhase) { _, phase in
             switch phase {
             case .active:
                 language.reload()
                 Task { await model.refreshBlockerStates() }
             case .background:
-                #if os(iOS)
                 BackgroundRefresh.schedule()
-                #endif
             case .inactive:
                 break
             @unknown default:
                 break
             }
-        }
-    }
-
-    #if os(macOS)
-    /// scenePhase doesn't reliably follow app activation on macOS, so also listen for it.
-    /// Coming back from Safari's settings then shows the new blocker state right away.
-    private func refreshBlockerStatesOnActivation() async {
-        for await _ in NotificationCenter.default.notifications(named: NSApplication.didBecomeActiveNotification) {
-            await model.refreshBlockerStates()
         }
     }
     #endif
