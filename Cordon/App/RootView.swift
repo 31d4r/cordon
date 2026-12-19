@@ -2,7 +2,7 @@ import SwiftUI
 
 /// The tab shell. Each tab owns an independent navigation stack.
 struct RootView: View {
-    @State private var router = AppRouter()
+    @State var router = AppRouter()
 
     var body: some View {
         @Bindable var router = router
