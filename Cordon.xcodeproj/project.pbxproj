@@ -132,6 +132,26 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		1D9F2BFEFC87A0483F957E1D /* ContentBlockerInfo/Annoyances */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ContentBlockerInfo/Annoyances;
+			sourceTree = "<group>";
+		};
+		41E0442092BA98D688D3AFCB /* ContentBlockerInfo/Ads */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ContentBlockerInfo/Ads;
+			sourceTree = "<group>";
+		};
+		69424C3E8DA142D03035C877 /* ContentBlockerInfo/Custom */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ContentBlockerInfo/Custom;
+			sourceTree = "<group>";
+		};
+		860EDC758606B577E87331B8 /* ContentBlockerInfo/Privacy */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ContentBlockerInfo/Privacy;
+			sourceTree = "<group>";
+		};
 		B6413AAB96F4A667D9ADFB63 /* ContentBlocker */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
@@ -152,29 +172,9 @@
 			path = Cordon;
 			sourceTree = "<group>";
 		};
-		41E0442092BA98D688D3AFCB /* ContentBlockerInfo/Ads */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = ContentBlockerInfo/Ads;
-			sourceTree = "<group>";
-		};
-		860EDC758606B577E87331B8 /* ContentBlockerInfo/Privacy */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = ContentBlockerInfo/Privacy;
-			sourceTree = "<group>";
-		};
-		1D9F2BFEFC87A0483F957E1D /* ContentBlockerInfo/Annoyances */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = ContentBlockerInfo/Annoyances;
-			sourceTree = "<group>";
-		};
 		DB3A8AFC435931E22BAD6B8A /* ContentBlockerInfo/Security */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = ContentBlockerInfo/Security;
-			sourceTree = "<group>";
-		};
-		69424C3E8DA142D03035C877 /* ContentBlockerInfo/Custom */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = ContentBlockerInfo/Custom;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -275,8 +275,8 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				B6413AAB96F4A667D9ADFB63 /* ContentBlocker */,
 				69424C3E8DA142D03035C877 /* ContentBlockerInfo/Custom */,
+				B6413AAB96F4A667D9ADFB63 /* ContentBlocker */,
 			);
 			name = CordonBlockerCustom;
 			packageProductDependencies = (
@@ -299,8 +299,8 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				B6413AAB96F4A667D9ADFB63 /* ContentBlocker */,
 				41E0442092BA98D688D3AFCB /* ContentBlockerInfo/Ads */,
+				B6413AAB96F4A667D9ADFB63 /* ContentBlocker */,
 			);
 			name = CordonBlockerAds;
 			packageProductDependencies = (
@@ -323,8 +323,8 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				B6413AAB96F4A667D9ADFB63 /* ContentBlocker */,
 				1D9F2BFEFC87A0483F957E1D /* ContentBlockerInfo/Annoyances */,
+				B6413AAB96F4A667D9ADFB63 /* ContentBlocker */,
 			);
 			name = CordonBlockerAnnoyances;
 			packageProductDependencies = (
@@ -371,8 +371,8 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				B6413AAB96F4A667D9ADFB63 /* ContentBlocker */,
 				860EDC758606B577E87331B8 /* ContentBlockerInfo/Privacy */,
+				B6413AAB96F4A667D9ADFB63 /* ContentBlocker */,
 			);
 			name = CordonBlockerPrivacy;
 			packageProductDependencies = (
@@ -679,7 +679,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = Cordon/Resources/Cordon.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 89ZNTTCP5L;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
@@ -971,7 +971,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = Cordon/Resources/Cordon.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 2;
+				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 89ZNTTCP5L;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
